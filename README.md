@@ -1,6 +1,6 @@
 # policy-search
 
-Ask questions about a folder of company policy PDFs and get the exact document and page, or a clear "not in the policies".
+Ask questions about a folder of company policy PDFs and get the exact document and page.
 Use it as a web app, on the command line, or as an MCP server that gives an AI assistant access to your policies.
 
 ## What I found
