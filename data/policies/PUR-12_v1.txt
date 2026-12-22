@@ -1,0 +1,48 @@
+number: PUR-12
+title: Supplier Performance and Sustainability
+version: 1.1
+effective: 2025-06-01
+applies: All countries
+owner: Group Purchasing
+---
+# 1 Purpose
+We want suppliers that deliver well and act responsibly. This policy explains how suppliers are scored, what happens when they perform badly, and which environmental and social standards they must meet.
+# 2 Which suppliers are reviewed
+Strategic suppliers are reviewed every quarter. A supplier is strategic when we spend more than EUR 2 million a year with it or when a failure would stop production within five days. All suppliers with a yearly spend above EUR 250,000 are reviewed once a year. Others are reviewed only when there is a problem.
+# 3 Scorecard
+## 3.1 Measures
+| Measure | Target | Weight |
+| Delivery on time | 95 percent | 35 percent |
+| Quality of goods | 99 percent accepted | 30 percent |
+| Correct invoices | 97 percent | 15 percent |
+| Response to problems | 2 working days | 10 percent |
+| Sustainability | Score of 60 | 10 percent |
+A delivery counts as on time when it arrives no more than one day early and no more than two days late.
+## 3.2 Grades
+| Grade | Score | What follows |
+| A | 90 to 100 | Preferred for new business |
+| B | 75 to 89 | Normal business |
+| C | 60 to 74 | Improvement plan |
+| D | Below 60 | No new orders |
+# 4 Poor performance
+## 4.1 Improvement plan
+A supplier with grade C agrees a written improvement plan within 15 working days. The plan runs for six months at most. The buyer checks progress every month.
+## 4.2 Leaving a supplier
+Two grades of D in a row lead to a planned exit. The buyer finds another source before the last order is placed. The exit is agreed with the head of production if parts for our products are affected.
+# 5 Social standards
+Suppliers pay at least the legal minimum wage, allow workers to organise and employ nobody under the age of 16. Work with special risks is limited to people aged 18 or older. Working time does not exceed 60 hours a week including overtime.
+# 6 Environment
+## 6.1 Carbon data
+Suppliers with a yearly spend above EUR 1 million report their greenhouse gas emissions to us every April. From 2027 the threshold falls to EUR 500,000.
+## 6.2 Packaging
+Packaging contains at least 50 percent recycled cardboard. Polystyrene chips are not accepted. Wooden pallets carry the mark that shows heat treatment.
+## 6.3 Banned substances
+Materials that contain asbestos, mercury or lead solder are refused. The buyer asks for a safety data sheet for every chemical product.
+# 7 Site visits
+We visit suppliers that are rated as high risk at least once every two years. Visits check safety, working conditions and storage. A serious danger to life must be corrected at once, and orders stop until it is.
+# 8 Local and small suppliers
+At least 20 percent of spend in each country should go to small and medium-sized firms. This is a goal and not a reason to skip competition.
+# 9 Awards
+Each year the three best suppliers receive an award at the supplier day in September. Winners may use the award in their own advertising for one year.
+# 10 Related policies
+See PUR-03 for how sustainability is scored in tenders.

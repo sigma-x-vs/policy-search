@@ -1,0 +1,42 @@
+number: PUR-09
+title: Software, Cloud and Data Suppliers
+version: 1.4
+effective: 2025-05-01
+applies: All countries
+owner: Information Security
+---
+# 1 Purpose
+Software and online services can expose our data and our customers' data. This policy adds security and privacy checks to the normal purchasing steps. It applies to paid and to free services, including browser extensions and tools based on artificial intelligence.
+# 2 Before you buy
+The requester checks the list of approved software on the IT portal. If a tool on the list meets the need, a different tool is not bought. New tools are requested through the IT portal and not by purchasing card.
+# 3 Data classes
+The checks depend on the most sensitive data that the service will hold.
+| Data class | Example | Check needed |
+| Public | Published brochures | None |
+| Internal | Meeting notes | Short questionnaire |
+| Confidential | Prices, drawings | Full security review |
+| Restricted | Health data, passwords | Full review and penetration test report |
+# 4 Security review
+## 4.1 Evidence
+For a full review the supplier provides an ISO 27001 certificate or a SOC 2 Type II report that is less than 12 months old. A small supplier without a certificate may answer the long questionnaire instead, and Information Security then holds a call with its technical lead.
+## 4.2 Time
+The short questionnaire is reviewed within three working days. A full review takes up to 20 working days. A purchase may not go ahead while the review is open.
+## 4.3 Result
+The result is approved, approved with conditions or rejected. Conditions have an owner and a date. A rejected supplier may apply again after six months.
+# 5 Personal data
+## 5.1 Agreement
+A data processing agreement is signed before any personal data is shared. The Data Protection Officer keeps the list of all processors.
+## 5.2 Location
+Personal data of employees and customers in the European Union and the United Kingdom is stored inside those regions. Storage elsewhere needs the written consent of the Data Protection Officer. Data about employees in India may be stored in India or in the European Union.
+## 5.3 Incidents
+The supplier must report a data breach to us within 24 hours of finding it. The contract names a contact who can be reached day and night.
+# 6 Artificial intelligence services
+A supplier may not use our data to train its models unless the chief information officer has agreed in writing. Confidential and restricted data may be entered only into services that Information Security has approved for that data class. Output that affects people, such as the screening of job applicants, is always checked by a person.
+# 7 Licences
+Licences are bought by the IT department for the whole company. The number of licences is compared with real use every six months, and licences that were not used for 90 days are withdrawn. Open source components are allowed when their licence is on the approved list kept by the Legal Department.
+# 8 Access and sign-in
+Every service with more than 25 users must support single sign-on. Administrator accounts always use multi-factor authentication. Accounts of people who leave are closed on the same day.
+# 9 End of service
+The supplier returns our data in a common format within 30 days of the end of the contract. It deletes all copies within a further 60 days and confirms this in writing.
+# 10 Related policies
+See PUR-02 for the risk rating of vendors and PUR-08 for contract clauses.

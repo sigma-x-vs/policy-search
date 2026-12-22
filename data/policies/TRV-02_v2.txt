@@ -1,0 +1,41 @@
+number: TRV-02
+title: Travel Supplement for India
+version: 2.0
+effective: 2025-04-01
+applies: India
+owner: Human Resources India
+---
+# 1 Purpose
+This supplement applies to employees who are based in India. It adds to TRV-01 and replaces it where the two differ. Amounts are in Indian rupees (INR).
+# 2 Daily allowance
+Employees in India receive a fixed daily allowance for meals instead of real costs. No receipts are needed for the allowance. City groups follow the list kept by Human Resources India.
+| City group | Full day | Half day |
+| Group A: Mumbai, Delhi, Bengaluru | INR 1,800 | INR 900 |
+| Group B: Pune, Chennai, Hyderabad | INR 1,500 | INR 750 |
+| Group C: all other cities | INR 1,100 | INR 550 |
+A half day is a trip of between six and twelve hours. Shorter trips do not receive an allowance.
+# 3 Hotels
+Hotel limits for travel inside India replace those in TRV-01. They do not include tax.
+| City group | Employees | Department heads |
+| Group A | INR 7,500 | INR 11,000 |
+| Group B | INR 6,000 | INR 9,000 |
+| Group C | INR 4,000 | INR 6,500 |
+An employee who stays with friends or family receives INR 1,000 a night in place of hotel costs. The hotel invoice must show the GST number of Brindlemark, because we cannot recover the tax without it.
+# 4 Local transport
+## 4.1 Private vehicles
+| Vehicle | Rate per kilometre |
+| Car | INR 14 |
+| Motorcycle | INR 6 |
+The rate includes fuel, insurance and wear. Tolls and parking are paid separately against a receipt.
+## 4.2 Trains
+Employees may travel in AC 2-tier. Department heads may travel in AC first class. Tatkal bookings are allowed when a trip is approved less than three days before departure.
+## 4.3 Late working
+An employee who leaves the office after 21:00 may take a taxi home at the cost of the company. For women, the company arranges a car with a security escort after 20:00.
+# 5 Advances
+An advance of up to 80 percent of the expected cost can be paid for trips longer than three days. It is settled within 10 days of return. An unsettled advance is deducted from salary after 45 days.
+# 6 Travel abroad
+Foreign currency is issued through the company's forex card. Unused currency is handed back within 15 days of return. The visa fee and the cost of required vaccinations are paid by the company.
+# 7 Claims
+Claims are submitted in the India expense tool by the 5th of the month to be paid at the end of the same month. Original GST invoices are kept by Finance in Pune.
+# 8 Contact
+Questions go to the travel desk of Human Resources India, which answers within one working day.

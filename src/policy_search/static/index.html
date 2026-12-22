@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Policy search</title>
+<link rel="icon" href="/static/icon.svg">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main id="login" class="login" hidden>
+  <h1>Policy search</h1>
+  <form id="login-form">
+    <label for="token">Access token</label>
+    <input id="token" type="password" autocomplete="current-password" maxlength="200" required>
+    <button>Sign in</button>
+    <p id="login-error" class="error" role="alert"></p>
+  </form>
+</main>
+
+<div id="app" hidden>
+  <header>
+    <form id="ask">
+      <label for="question">Ask about a purchasing or travel rule</label>
+      <div class="row">
+        <input id="question" type="search" maxlength="300" minlength="3" autocomplete="off" required>
+        <select id="country" aria-label="Country"><option value="">All countries</option></select>
+        <button id="submit">Search</button>
+      </div>
+    </form>
+    <button id="logout" class="quiet">Sign out</button>
+  </header>
+  <main class="desk">
+    <section id="results" aria-live="polite"></section>
+    <article id="sheet" class="sheet" aria-label="Policy page" hidden>
+      <h2 id="sheet-title"></h2>
+      <div id="sheet-text" class="policy"></div>
+      <footer>
+        <button id="previous" class="quiet">Previous page</button>
+        <span id="sheet-page"></span>
+        <button id="next" class="quiet">Next page</button>
+      </footer>
+    </article>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

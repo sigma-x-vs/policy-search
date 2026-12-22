@@ -1,0 +1,49 @@
+number: PUR-06
+title: Conflicts of Interest and Gifts
+version: 3.0
+effective: 2025-03-01
+applies: All countries
+owner: Compliance Office
+---
+# 1 Purpose
+Purchasing decisions must be made in the interest of Brindlemark and nobody else. This policy explains which personal interests must be reported and which gifts may be accepted from suppliers.
+# 2 What a conflict is
+A conflict of interest exists when a private interest could influence a business decision, or when it could look that way to others. Having a conflict is not wrong in itself. Hiding it is.
+## 2.1 Examples
+- a close relative works for or owns a supplier;
+- an employee has a second job with a supplier or a competitor;
+- an employee holds shares in a supplier that is not listed on a stock exchange;
+- an employee holds more than 1 percent of a listed supplier;
+- a supplier has done private work at an employee's home in the last two years.
+## 2.2 Close relatives
+Close relatives are a spouse or partner, children, parents, brothers and sisters, and anybody who lives in the same home.
+# 3 Reporting a conflict
+## 3.1 When
+Employees report a conflict in the compliance portal within five working days of learning about it. Buyers, approvers and members of a tender team also confirm their interests every January, even if they have nothing to report.
+## 3.2 What happens next
+The line manager and the Compliance Office decide within ten working days what to do. Until then the employee takes no part in decisions about the supplier. The usual outcome is that a colleague takes over the work.
+# 4 Gifts from suppliers
+## 4.1 Limits
+Small gifts are acceptable when they are given openly and rarely. The limits below apply to one employee and one supplier in a calendar year. They depend on the country in which the employee works.
+| Country | Gifts per year | Meals per person |
+| India | EUR 25 | EUR 30 |
+| Germany | EUR 35 | EUR 60 |
+| United Kingdom | EUR 50 | EUR 70 |
+| United States | EUR 45 | EUR 75 |
+| Other countries | EUR 30 | EUR 40 |
+## 4.2 Never allowed
+Cash, gift cards, loans, personal discounts and holidays are never accepted, whatever their value. The same is true of anything offered to a member of the family.
+## 4.3 During a tender
+From the day a tender is published until the contract is signed, members of the evaluation team accept nothing from any bidder, not even a coffee or a meal.
+## 4.4 When a gift cannot be refused
+If refusing would cause serious offence, the employee accepts on behalf of the company and hands the gift to the Compliance Office within three working days. Such gifts are raffled each December and the money goes to charity.
+# 5 Events and travel paid by suppliers
+A trade fair, factory visit or training day may be accepted when it has a clear business purpose and the department head agrees in writing. Brindlemark always pays for flights and hotels. Tickets to sports events and concerts are refused unless the supplier's own staff attend with the guest, and the value counts towards the yearly limit for gifts.
+# 6 Former employees
+A person who left Brindlemark less than 12 months ago may not represent a supplier in talks with us. The Compliance Office may allow an exception when the person had no contact with purchasing.
+# 7 Speaking up
+Employees can report concerns to their manager, to the Compliance Office or through the confidential line, which is run by an outside firm. Reports can be made without giving a name. Anyone who punishes a person for an honest report will face disciplinary action.
+# 8 Consequences
+Failure to report a conflict can lead to a warning or dismissal. A supplier that offers a bribe is blocked for at least five years.
+# 9 Related policies
+See PUR-02 for checks on new vendors and PUR-03 for the rules on tenders.

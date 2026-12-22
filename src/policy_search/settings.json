@@ -1,0 +1,34 @@
+{
+ "default": "section",
+ "splitters": {
+  "page": {
+   "options": {},
+   "context": false,
+   "k1": 1.8,
+   "b": 0.3,
+   "weak_below": 0.56,
+   "dev_mrr": 0.7593
+  },
+  "size": {
+   "options": {
+    "size": 900,
+    "overlap": 0
+   },
+   "context": true,
+   "k1": 1.2,
+   "b": 0.3,
+   "weak_below": 0.69,
+   "dev_mrr": 0.7503
+  },
+  "section": {
+   "options": {
+    "size": 900
+   },
+   "context": true,
+   "k1": 1.2,
+   "b": 0.3,
+   "weak_below": 0.59,
+   "dev_mrr": 0.7487
+  }
+ }
+}

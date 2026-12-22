@@ -1,0 +1,49 @@
+number: TRV-01
+title: Travel and Expenses
+version: 5.0
+effective: 2025-01-01
+applies: All countries
+owner: Human Resources
+---
+# 1 Purpose
+This policy explains how business travel is booked, what is paid for and how employees get their money back. Country supplements add local rules. Where a supplement differs from this policy, the supplement applies to employees who are based in that country.
+# 2 Before a trip
+Travel is approved by the line manager before anything is booked. Trips to another continent also need the approval of the department head. A video meeting is considered first. All bookings are made in the travel portal, so that we can find people in an emergency.
+# 3 Transport
+## 3.1 Flights
+| Length of flight | Class allowed |
+| Up to 6 hours | Economy |
+| 6 to 10 hours | Premium economy |
+| More than 10 hours | Business |
+Flights are booked at least 14 days before departure where possible. The cheapest fare within two hours of the preferred time is chosen. Employees may keep their frequent flyer points, but may not choose a dearer flight to collect them.
+## 3.2 Trains
+Trains are used instead of planes when the journey takes less than four hours. First class is allowed on journeys of more than two hours.
+## 3.3 Cars
+A rental car is booked in the compact class. A larger car is allowed for three or more people or for heavy equipment. Use of a private car is paid at EUR 0.32 per kilometre unless a country supplement gives another rate. Fines for parking or speeding are never paid by the company.
+## 3.4 Taxis
+Taxis and ride services are allowed when public transport is not practical, between 22:00 and 06:00, or with heavy luggage.
+# 4 Hotels
+The most that is paid for one night, including breakfast, depends on the city. If no room is available at this price, the line manager may allow up to 20 percent more.
+{{hotel_table}}
+# 5 Meals
+Meals are paid at real cost against a receipt, up to a daily total. Breakfast is not paid again if it is included in the hotel price.
+| Meal | Highest amount |
+| Breakfast | EUR 12 |
+| Lunch | EUR 20 |
+| Dinner | EUR 35 |
+Alcohol is not paid for, except when customers are guests. Tips of up to 10 percent are paid where they are usual.
+# 6 Customer entertainment
+The most senior employee present pays the bill. The claim lists all guests, their companies and the reason for the meeting. The limit is EUR 80 per person.
+# 7 Claims
+## 7.1 Time limit
+A claim is submitted within 30 days of the end of the trip. Claims older than 90 days are not paid. The line manager approves a claim within five working days, and the money is paid with the next salary.
+## 7.2 Receipts
+A receipt is needed for every cost above EUR 10. A card slip that does not show what was bought is not a receipt. Photographs are accepted if all four corners of the receipt can be seen.
+# 8 Long stays
+For stays of more than 21 nights in one place, an apartment is booked instead of a hotel. The employee may travel home every second weekend at the cost of the company.
+# 9 Safety
+Travel to countries with a high security risk needs the approval of the Security Desk. Employees who travel abroad are covered by the company's travel insurance, which includes medical care and transport home. No more than eight members of the same team may travel on one aircraft.
+# 10 Private days
+An employee may add private days to a trip. The company pays only what the business trip alone would have cost, and the travel insurance does not cover the private days.
+# 11 Related policies
+See TRV-02 for employees based in India and TRV-03 for employees based in Germany.

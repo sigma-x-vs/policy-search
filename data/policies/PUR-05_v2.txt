@@ -1,0 +1,50 @@
+number: PUR-05
+title: Goods Receipt and Returns
+version: 2.0
+effective: 2024-06-01
+applies: All countries
+owner: Warehouse Operations
+---
+# 1 Purpose
+This policy covers the moment goods arrive, the checks that are made, and the return of goods that are wrong, damaged or not needed. A correct receipt allows the supplier to be paid on time.
+# 2 Receiving goods
+## 2.1 At the dock
+Warehouse staff count the packages and compare them with the delivery note before the driver leaves. Visible damage is written on the delivery note, photographed and signed by the driver. A delivery without an order number is held in the quarantine area for up to three working days while the buyer is found.
+## 2.2 Recording
+The receipt is recorded in the system on the day of arrival. Only the quantity that was really received is recorded, even if the delivery note shows more. The person who ordered the goods may not record their receipt when the order is worth more than EUR 1,000.
+## 2.3 Partial and excess deliveries
+A partial delivery is accepted and the order stays open for the rest. An excess of up to 3 percent is accepted for bulk materials such as cable, chemicals and packaging. Any other excess is refused or returned at the cost of the supplier.
+# 3 Inspection
+## 3.1 Time limits
+Goods are inspected within the time in the table. Hidden defects that are found later are reported to the supplier as soon as they are discovered.
+| Type of goods | Inspect within |
+| Office supplies | 5 working days |
+| Electronic equipment | 3 working days |
+| Raw materials | 2 working days |
+| Chemicals and gases | 1 working day |
+| Refrigerated goods | 2 hours |
+## 3.2 Sampling
+For deliveries of more than 200 identical items, inspectors check a sample of 5 percent, with a minimum of 10 items. If more than one item in the sample fails, the whole delivery is checked.
+# 4 Returning goods
+## 4.1 Return number
+No goods leave the site without a return number from the supplier. The buyer asks for the number within two working days of the inspection report. The number is written on the outside of every package.
+## 4.2 Return periods
+| Reason for return | Send back within |
+| Wrong item delivered | 14 days |
+| Damaged in transport | 7 days |
+| Faulty under warranty | Warranty period |
+| Ordered by mistake | 10 days, supplier must agree |
+## 4.3 Who pays
+The supplier pays for the return of goods that are wrong, damaged or faulty. Brindlemark pays when we ordered by mistake. A restocking fee of up to 15 percent may be accepted by the buyer. A higher fee needs the agreement of the department head.
+## 4.4 What cannot be returned
+Items made to our own drawings, opened software and goods with a broken hygiene seal cannot be returned unless they are faulty.
+# 5 Money back
+The buyer asks for a credit note on the day the goods leave the site. If no credit note arrives within 20 working days, the buyer informs Accounts Payable, which holds back the same amount from the next payment to the supplier.
+# 6 Dangerous goods
+Batteries, solvents and pressurised containers are returned only by a carrier with a dangerous goods licence. The site safety adviser signs the transport document. These goods may never be sent by ordinary post.
+# 7 Disposal
+When a supplier does not want faulty goods back, they are destroyed or recycled locally. The buyer obtains written consent from the supplier, and two employees sign the disposal record. Equipment with a memory is wiped by the IT department first.
+# 8 Stock count
+Each warehouse counts its complete stock once a year, in November. High-value items are counted every month. A difference of more than 2 percent of stock value is explained in writing to the finance director.
+# 9 Related policies
+See PUR-04 for how receipts are matched with invoices and PUR-12 for how returns affect the rating of a supplier.

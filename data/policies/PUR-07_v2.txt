@@ -1,0 +1,44 @@
+number: PUR-07
+title: Purchasing Cards
+version: 2.3
+effective: 2025-04-01
+applies: All countries
+owner: Treasury
+---
+# 1 Purpose
+Purchasing cards are a quick way to buy low-value items without a purchase order. This policy explains who can hold a card, what it can be used for and how spending is checked.
+# 2 Getting a card
+An employee may hold a card after six months of service. The department head signs the application, and the employee completes a 30-minute online course before the card is sent. Contractors and interns cannot hold a card. The course is repeated every two years.
+# 3 Limits
+## 3.1 Card types
+| Card type | Per purchase | Per month |
+| Basic | EUR 250 | EUR 1,000 |
+| Standard | EUR 750 | EUR 4,000 |
+| Site manager | EUR 2,000 | EUR 12,000 |
+| Event team | EUR 3,000 | EUR 20,000 |
+## 3.2 Temporary increase
+Treasury can raise a limit for up to 14 days. The request comes from the department head and gives the reason. No more than three increases are allowed for a card in one calendar year.
+# 4 What a card may be used for
+Typical uses are office supplies, small tools, online training, postage and trade books. The cardholder first checks whether the item can be ordered from the internal catalogue, because catalogue prices are usually lower.
+# 5 What a card may not be used for
+- cash withdrawals and money transfers;
+- alcohol and tobacco;
+- fuel for private cars;
+- software of any kind, including free trials that need a card number;
+- hazardous materials;
+- personal purchases, even if the money is paid back later.
+# 6 Monthly check
+## 6.1 Receipts
+The cardholder uploads a receipt for every purchase within seven days. If a receipt is lost, the cardholder fills in a missing receipt form. More than two missing receipts in six months leads to suspension of the card.
+## 6.2 Review
+The statement closes on the 25th of each month. The cardholder confirms it within five working days, and the line manager reviews it within a further five. Internal Audit examines a random 10 percent of statements each quarter.
+# 7 Lost or stolen cards
+The cardholder calls the bank at once and then informs Treasury on the same day. The bank carries the loss from the moment of the call. If the loss was reported more than 24 hours after it was noticed, the department bears the cost of any misuse.
+# 8 Disputed charges
+The cardholder first contacts the seller. If the matter is not settled within 15 days, Treasury opens a dispute with the bank. The bank accepts disputes for up to 60 days after the statement date.
+# 9 Leaving or changing role
+The card is returned to the line manager on or before the last working day. When an employee moves to another department, the card is cancelled and a new application is made.
+# 10 Personal use by mistake
+If a card is used by mistake for a private purchase, the employee informs Treasury within two working days and repays the amount from the next salary. A second mistake in 12 months is treated as misuse.
+# 11 Related policies
+See TRV-01 for travel costs, which are paid with the travel card and not with a purchasing card.

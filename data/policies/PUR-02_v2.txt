@@ -1,0 +1,51 @@
+number: PUR-02
+title: Vendor Onboarding and Vendor Data
+version: 2.1
+effective: 2025-02-01
+applies: All countries
+owner: Vendor Master Data Team
+---
+# 1 Purpose
+This policy explains how a new vendor is checked and added to the vendor register, and how the details of an existing vendor are changed. Good vendor data protects Brindlemark from fraud, from late payments and from doing business with parties that are banned by law.
+# 2 Who does what
+The employee who needs the vendor is the sponsor. The sponsor collects the documents and explains why no existing vendor can meet the need. The Vendor Master Data Team checks the documents and creates the record. The person who creates a record may never approve a payment to that vendor.
+# 3 Before a vendor is added
+## 3.1 Search first
+The sponsor searches the vendor register by name and by tax number. A new record is refused if an active vendor with the same tax number already exists in the same country.
+## 3.2 Documents
+The documents that are needed depend on the vendor's country and on the spend expected in the first year. All documents must be less than six months old, except for the certificate of incorporation.
+| Document | Needed when |
+| Certificate of incorporation | Always, except for sole traders |
+| Bank confirmation letter | Always |
+| Tax registration certificate | Always |
+| Signed supplier code of conduct | Expected spend above EUR 10,000 |
+| Audited accounts for two years | Expected spend above EUR 100,000 |
+| Proof of liability insurance | Vendor staff work on our sites |
+## 3.3 Extra documents by country
+| Country | Extra document |
+| India | PAN card and GST certificate |
+| Germany | Extract from the commercial register |
+| United Kingdom | VAT certificate or exemption letter |
+| United States | Form W-9 |
+# 4 Checks
+## 4.1 Sanctions
+Every vendor and every owner with 25 percent or more of the shares is screened against sanctions lists before the record is created. The whole register is screened again each night. A possible match blocks the vendor at once, and only the Compliance Officer may release it.
+## 4.2 Risk rating
+Each vendor receives a rating of low, medium or high risk. The rating takes account of the country, the type of service, access to personal data and the share of revenue that comes from Brindlemark. High-risk vendors are reviewed every 12 months, medium-risk vendors every 24 months and low-risk vendors every 36 months.
+## 4.3 Dependence
+If Brindlemark would account for more than 40 percent of a vendor's yearly revenue, the sponsor must write an exit plan before the vendor is approved.
+# 5 Time to complete
+The Vendor Master Data Team completes a standard request within five working days of receiving all documents. High-risk vendors may take up to 15 working days. An urgent request can be completed in two working days if the department head confirms the reason in writing.
+# 6 Changing bank details
+## 6.1 Call-back
+A request to change a bank account is a common form of fraud. The team confirms every change by telephone, using a number that was already in the vendor register before the request arrived. A number that appears in the request itself must never be used.
+## 6.2 Second person and waiting time
+A second member of the team approves the change. No payment is made to the new account for seven calendar days after approval. During this time the vendor's previous contact person receives a notice of the change by email and by post.
+## 6.3 Suspected fraud
+If the call-back shows that the vendor did not ask for the change, the team blocks the vendor record and informs the Security Desk within one hour.
+# 7 Inactive vendors
+A vendor with no orders and no payments for 18 months is made inactive. To use the vendor again, the sponsor sends new bank and tax documents, and the sanctions check is repeated. Vendors that were removed for misconduct cannot be reactivated.
+# 8 One-time vendors
+A vendor that will be paid only once, for no more than EUR 1,500, may be entered as a one-time vendor. Only the bank confirmation letter and a tax number are needed. A one-time vendor may not be used for consultants or for individuals who work under our direction.
+# 9 Related policies
+See PUR-06 for connections between employees and vendors, PUR-09 for vendors that handle data and PUR-11 for how long vendor files are kept.

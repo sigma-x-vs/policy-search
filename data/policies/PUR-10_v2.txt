@@ -1,0 +1,41 @@
+number: PUR-10
+title: Emergency Purchases and Exceptions
+version: 2.0
+effective: 2024-11-01
+applies: All countries
+owner: Group Purchasing
+---
+# 1 Purpose
+Sometimes a purchase cannot wait for the normal steps. This policy describes what counts as an emergency, who may act, and what must be done afterwards so that the records are complete.
+# 2 What counts as an emergency
+An emergency exists when waiting would put people in danger, stop production, break the law or cause serious damage to property or to the environment. A missed deadline, a budget that is about to expire or a forgotten order is not an emergency.
+# 3 Who may act
+## 3.1 On site
+The site manager may spend up to EUR 20,000 for each emergency without an order. At night and at weekends the shift supervisor may spend up to EUR 5,000. Larger amounts need a call to the finance director on duty, who can approve by telephone.
+## 3.2 Choice of supplier
+A supplier from the emergency list is used first. The list is checked every March and names suppliers for power, water, heating, security and medical needs. If nobody on the list can help, any supplier may be used, but a supplier that is blocked in the vendor register may never be used.
+# 4 Afterwards
+## 4.1 Report
+The person who acted files an emergency report by the end of the next working day. The report states what happened, what was bought, from whom and at what price.
+## 4.2 Order after the event
+A purchase order is created within three working days and marked as an emergency. The normal approver confirms it. If the approver finds that there was no emergency, the case is handled as a breach.
+## 4.3 New vendors
+A vendor that was used for the first time in an emergency is registered within ten working days. Until the sanctions check is finished, no payment is made.
+# 5 Natural disasters and long events
+When an emergency lasts more than seven days, the chief operating officer sets up a crisis team. The team receives its own cost centre and may approve up to EUR 100,000 for each order. Its powers end after 30 days unless the board extends them.
+# 6 Other exceptions
+## 6.1 Asking for an exception
+An exception to any purchasing policy is requested in writing before the purchase. The request names the rule, the reason, the risk and the end date. Being short of time is not a reason.
+## 6.2 Who decides
+| Type of exception | Decided by |
+| Number of offers | Head of Group Purchasing |
+| Payment terms | Treasurer |
+| Security review | Chief information officer |
+| Gifts and interests | Compliance Officer |
+| Contract clauses | General Counsel |
+## 6.3 Limits
+An exception lasts for no more than six months and can be renewed once. No exception is possible for sanctions checks, for the ban on self-approval or for the call-back on bank details.
+# 7 Register and review
+All emergencies and exceptions are entered in one register. Group Purchasing reports the number and value to the audit committee twice a year. A department with more than four emergencies in a year prepares a plan to prevent them.
+# 8 Related policies
+See PUR-01 for normal approval and PUR-03 for purchases without competition.

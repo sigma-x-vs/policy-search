@@ -1,0 +1,46 @@
+number: PUR-11
+title: Purchasing Records and Audits
+version: 1.2
+effective: 2024-03-01
+applies: All countries
+owner: Internal Audit
+---
+# 1 Purpose
+Complete records let us show later why a decision was made and that the rules were followed. This policy states which records are kept, for how long, and how purchasing is audited.
+# 2 What is kept
+The purchasing file contains the requisition, the offers, the scoring, the approval, the order, the contract, the receipt and the invoice. Emails and chat messages that contain a decision are saved to the file. Notes on paper are scanned, and the paper is destroyed after 90 days.
+# 3 How long records are kept
+## 3.1 Standard periods
+The period starts at the end of the calendar year in which the file was closed.
+| Record | Kept for |
+| Purchase orders and receipts | 7 years |
+| Invoices and payment files | 10 years |
+| Contracts | 10 years after they end |
+| Offers that were not chosen | 3 years |
+| Vendor checks | 5 years after last payment |
+| Gift and interest reports | 6 years |
+## 3.2 Country differences
+Where local law asks for a longer period, the longer period applies. In India, tax invoices are kept for eight years. In the United States, records about government customers are kept for six years after final payment. Neither rule shortens a period in the table.
+## 3.3 Legal hold
+The Legal Department can place a hold on records that are needed for a dispute or an investigation. Records under a hold are not destroyed, even when the normal period has passed. The hold ends only with a written notice.
+# 4 Where records are kept
+Records are stored in the document system and not on personal drives or memory sticks. Access is given by role. Offers in a running tender can be seen only by the evaluation team.
+# 5 Destroying records
+At the end of the period the system deletes electronic records during the first week of February. The record owner receives a list 30 days before and may object. Paper with personal data is shredded by a certified firm.
+# 6 Audits
+## 6.1 Plan
+Internal Audit examines the purchasing department of each country at least once every two years. Countries with more than EUR 50 million of yearly spend are audited every year. Audits are announced four weeks ahead, except when fraud is suspected.
+## 6.2 Findings
+| Grade of finding | Correct within |
+| Critical | 30 days |
+| Major | 90 days |
+| Minor | 180 days |
+A finding that is not corrected in time is reported to the audit committee with the name of the responsible manager.
+## 6.3 Supplier audits
+Contracts above EUR 250,000 give us the right to inspect the supplier's books that relate to our work. We give notice of ten working days. The supplier carries the cost if we were overcharged by more than 3 percent.
+# 7 Data analysis
+Internal Audit runs automatic tests on all orders and payments every month. The tests look for split orders, payments at weekends, round amounts, and vendors that share a bank account with an employee.
+# 8 Training
+Everybody with a purchasing role completes a course on this policy within 60 days of starting and again every three years.
+# 9 Related policies
+See PUR-06 for reports of interests and PUR-08 for the contract register.

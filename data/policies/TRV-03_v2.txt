@@ -1,0 +1,33 @@
+number: TRV-03
+title: Travel Supplement for Germany
+version: 2.2
+effective: 2025-01-01
+applies: Germany
+owner: Human Resources Germany
+---
+# 1 Purpose
+This supplement applies to employees who are based in Germany. It adds to TRV-01 and replaces it where the two differ. It has been agreed with the works council.
+# 2 Meal allowance
+Employees in Germany receive a fixed allowance for meals instead of real costs. It follows the length of the absence from home and from the usual place of work.
+| Absence | Allowance |
+| More than 8 hours, one day | EUR 14 |
+| Day of arrival or departure | EUR 14 |
+| Full day of 24 hours | EUR 28 |
+The allowance is reduced when a meal is provided free of charge: by EUR 5.60 for breakfast and by EUR 11.20 each for lunch and dinner. After three months at the same place, the allowance ends.
+# 3 Transport
+## 3.1 Rail
+Rail is the first choice for journeys inside Germany. Flights inside Germany are allowed only when the train journey takes more than five hours. Employees who travel by train at least ten times a year receive a rail discount card, which may also be used privately.
+## 3.2 Private cars
+The use of a private car is paid at EUR 0.30 per kilometre. A motorcycle is paid at EUR 0.20 per kilometre. The company does not pay for damage to a private car unless the line manager ordered its use in writing.
+## 3.3 Company cars
+Employees with a company car use it for trips of up to 300 kilometres. Electric cars are charged at public stations with the charging card provided by the fleet team.
+# 4 Working time
+Time spent driving counts as working time. Time spent as a passenger counts as working time only if the employee works during the journey. Daily rest of eleven hours is kept after every trip.
+# 5 Overnight stays
+Without a hotel receipt, a fixed amount of EUR 20 is paid for each night. City tax is paid in addition to the hotel limit. The hotel invoice is made out to the company and not to the employee.
+# 6 Claims
+Claims are submitted within six weeks of the end of the trip. Receipts are scanned in the expense tool. The paper originals are kept by the employee until the claim is paid.
+# 7 Data protection
+Travel data is visible only to the line manager, to Finance and to Human Resources. It is deleted after ten years. The works council receives yearly figures without names.
+# 8 Contact
+Questions go to the travel team of Human Resources Germany.

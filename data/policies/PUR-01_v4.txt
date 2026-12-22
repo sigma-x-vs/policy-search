@@ -1,0 +1,51 @@
+number: PUR-01
+title: Purchase Approval Limits
+version: 4.0
+effective: 2025-07-01
+applies: All countries
+owner: Group Purchasing
+---
+# 1 Purpose
+This policy states who may commit Brindlemark to spend money with an outside supplier and up to what amount. It covers goods, services, software and works, whether bought once or under a longer agreement. Version 4.0 raises the standard limits, adds lower limits for some countries and shortens the time for which approval may be delegated. It replaces all earlier versions.
+# 2 Scope
+The policy applies to all employees and to contractors who hold a purchasing role. It does not cover payroll, taxes, bank charges or payments between Brindlemark companies. Purchases made with a company card follow PUR-07, which sets its own limits.
+# 3 Approval limits
+## 3.1 Standard limits
+Every order needs approval before it is sent to the supplier. The approver is the first person in the table whose limit covers the full value of the order. An approver with a higher limit may always approve in place of one with a lower limit.
+| Approver | Limit per order |
+| Team lead | EUR 2,500 |
+| Department manager | EUR 15,000 |
+| Department head | EUR 60,000 |
+| Finance director | EUR 250,000 |
+| Chief financial officer | EUR 1,000,000 |
+| Board | Above EUR 1,000,000 |
+## 3.2 Lower limits in some countries
+Local rules or a smaller finance team mean that some countries use lower limits. Where a country appears in this table, its figure replaces the standard limit. Roles that are not listed keep the standard limit.
+| Country | Department manager | Department head | Finance director |
+| India | EUR 8,000 | EUR 35,000 | EUR 120,000 |
+| Germany | EUR 15,000 | EUR 50,000 | EUR 250,000 |
+| United Kingdom | EUR 12,000 | EUR 60,000 | EUR 200,000 |
+| United States | EUR 15,000 | EUR 60,000 | EUR 225,000 |
+## 3.3 Currency
+Orders in another currency are converted to euro at the rate that Treasury publishes on the first working day of each month. The rate on the day the request is raised is used, and a later change in the rate does not require a new approval.
+# 4 How the limits are applied
+## 4.1 Full value
+The value of an order is the total expected spend over its whole life, without recoverable tax. A three-year service agreement is approved at the cost of all three years, including any set-up fee and any renewal that takes effect without a new decision.
+## 4.2 Splitting
+An order may not be divided to bring it under a limit. Two or more orders to one supplier for the same need within 90 days are treated as one order. The purchasing system flags such orders and sends them to the country controller for review.
+## 4.3 Increases
+An approved order must be approved again if its value rises by more than 10 percent or by more than EUR 5,000, whichever is reached first. The new approval is based on the new total and not on the amount of the increase.
+## 4.4 Framework agreements
+A framework agreement is approved once at its estimated total value. Orders placed under it need only the approval of the budget holder, as long as the total released stays within the approved estimate.
+# 5 Delegation
+An approver who is away may delegate approval in writing for up to 30 calendar days. The delegate must hold a position no more than one level below the approver. A delegate may not pass the authority on to somebody else. The delegation is recorded in the purchasing system before it starts, and it ends on the recorded date even if the approver has not yet returned.
+# 6 Self-approval
+Nobody may approve an order that they requested, that benefits them personally, or that was requested by a member of their household. In these cases the order goes to the approver one level higher, whatever its value.
+# 7 Capital purchases
+Equipment that costs more than EUR 10,000 and will be used for more than three years is a capital purchase. It needs an investment request in addition to the approval in section 3. The request compares at least one alternative, such as leasing or repair, and shows the expected payback period. Capital purchases that were not in the annual budget also need the written agreement of the chief financial officer.
+# 8 Time allowed for approval
+An approver should decide within three working days. After five working days without a decision, the purchasing system sends the request to the next approver in the table. Silence is never treated as approval.
+# 9 Breaches
+Spending without approval is reported to the finance director of the country. A first breach leads to a reminder and a short training course. A second breach within 12 months leads to the loss of purchasing rights for six months.
+# 10 Related policies
+See PUR-03 for quotations and tenders, PUR-07 for purchasing cards, PUR-08 for who may sign a contract and PUR-10 for urgent purchases.

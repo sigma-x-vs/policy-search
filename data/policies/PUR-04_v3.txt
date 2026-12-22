@@ -1,0 +1,48 @@
+number: PUR-04
+title: Invoice Matching and Payment
+version: 3.2
+effective: 2025-01-15
+applies: All countries
+owner: Accounts Payable
+---
+# 1 Purpose
+Accounts Payable pays an invoice only when Brindlemark ordered the goods or services, received them, and was charged the agreed price. This policy explains how that is checked and when suppliers are paid.
+# 2 Receiving invoices
+Suppliers send invoices as a PDF or as a structured electronic file to the central invoice address. Paper invoices are accepted only where the law requires them. Employees who receive an invoice directly must forward it within two working days. An invoice must show the purchase order number. An invoice without an order number is returned to the supplier and does not count as received.
+# 3 Three-way match
+## 3.1 What is compared
+The system compares the invoice with the purchase order and with the goods receipt. It checks the supplier, the currency, the quantity, the unit price and the tax for each line.
+## 3.2 Tolerances
+Small differences are accepted without review. Both the percentage and the amount must be respected, so the smaller of the two applies.
+| Difference | Percentage | Amount per line |
+| Unit price | 2 percent | EUR 50 |
+| Quantity | 0 percent | None |
+| Freight not on the order | 5 percent of order | EUR 100 |
+| Rounding of tax | Not applicable | EUR 1 |
+No tolerance applies to a supplier's bank account or to the currency. A price that is lower than the order is always accepted.
+## 3.3 Services
+Services have no goods receipt. The person who ordered the service confirms in the system that the work was done, and attaches a timesheet or an acceptance note. This confirmation takes the place of the goods receipt.
+## 3.4 Exceptions
+An invoice outside the tolerances is blocked and sent to the buyer. The buyer has five working days to correct the order, ask for a credit note or explain the difference. After ten working days the case goes to the country controller.
+# 4 Invoices without an order
+Some costs do not need a purchase order. These are rent, utilities, insurance premiums, court fees and subscriptions below EUR 300 a year. They are approved by the budget holder in the invoice system. Any other invoice without an order is reported as a breach of PUR-01.
+# 5 Duplicate invoices
+The system refuses an invoice when the supplier, the invoice number and the amount are the same as one already recorded. It also warns when the same supplier sends the same amount within 30 days under another number. Accounts Payable must clear the warning before payment.
+# 6 Payment
+## 6.1 Terms
+The standard term is 45 days from receipt of a correct invoice. Small suppliers with fewer than 50 employees are paid within 30 days. Shorter terms are allowed when the law requires them or when an early payment discount is worth at least 1 percent.
+| Country | Longest payment term allowed |
+| India | 45 days for registered small enterprises |
+| Germany | 60 days |
+| United Kingdom | 60 days |
+| United States | 75 days |
+## 6.2 Payment runs
+Payments are made every Tuesday and Thursday. Manual payments outside these runs need the approval of the treasurer and of the finance director. Two people release every payment file, and neither of them may have entered an invoice in it.
+## 6.3 Payment in advance
+Payment in advance is avoided. Up to 30 percent of the order value may be paid in advance if the supplier provides a bank guarantee for the same amount. Without a guarantee, an advance is limited to EUR 5,000.
+# 7 Credit notes
+A credit note is recorded within three working days and is set off against the next payment. If no invoice from the supplier is expected within 60 days, Accounts Payable asks for a refund.
+# 8 Statement check
+Accounts Payable compares supplier statements with its own records every quarter for the 50 largest suppliers. Differences above EUR 500 are resolved within 20 working days.
+# 9 Related policies
+See PUR-02 for changes to bank details, PUR-05 for goods receipts and PUR-11 for how long invoices are kept.

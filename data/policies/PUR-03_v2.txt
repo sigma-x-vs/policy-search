@@ -1,0 +1,49 @@
+number: PUR-03
+title: Quotations, Tenders and Supplier Selection
+version: 2.0
+effective: 2024-10-01
+applies: All countries
+owner: Group Purchasing
+---
+# 1 Purpose
+Competition gives Brindlemark fair prices and shows that suppliers are chosen for good reasons. This policy explains how many offers are needed, how a tender is run and when competition may be skipped.
+# 2 Requisition
+Every purchase above EUR 500 starts with a purchase requisition. The requisition describes the need, the quantity, the delivery date and the cost centre. It names a supplier only as a suggestion. Purchasing may refuse a requisition that describes a single brand without a technical reason.
+# 3 Number of offers
+The number of offers depends on the full value of the purchase as defined in PUR-01.
+| Value of purchase | Competition needed |
+| Up to EUR 5,000 | One written offer |
+| EUR 5,001 to EUR 50,000 | Three written offers |
+| EUR 50,001 to EUR 200,000 | Request for proposal, four suppliers invited |
+| Above EUR 200,000 | Formal tender, five suppliers invited |
+If fewer suppliers answer than were invited, the buyer may continue when at least two valid offers were received. With only one valid offer, the head of Group Purchasing must agree before the process goes on.
+# 4 Formal tender
+## 4.1 Timetable
+Suppliers have at least 20 working days to answer a formal tender and at least 10 working days to answer a request for proposal. Questions from one supplier are answered to all suppliers at the same time, without naming who asked.
+## 4.2 Sealed offers
+Offers in a formal tender are uploaded to the tender portal and stay locked until the closing time. Two people open them together. An offer that arrives late is not considered, even if it is only a few minutes late, unless the portal itself was out of service.
+## 4.3 Evaluation team
+At least three people score the offers, and at least one of them comes from outside the department that needs the purchase. Each member scores alone before the team meets. Members sign a declaration of interests before they see the offers.
+# 5 Scoring
+The weights are fixed before the offers are opened and cannot be changed afterwards. Price must count for at least 40 percent of the total score. Sustainability must count for at least 10 percent in every formal tender.
+| Criterion | Normal weight |
+| Price and total cost | 45 percent |
+| Quality and technical fit | 25 percent |
+| Delivery and service | 20 percent |
+| Sustainability | 10 percent |
+# 6 Purchases without competition
+## 6.1 Allowed reasons
+A single supplier may be chosen without competition only in these cases:
+- the item is protected by a patent or can be supplied by only one maker;
+- spare parts or updates are needed for equipment already owned;
+- a tender in the last 12 months produced no valid offer;
+- the purchase qualifies as an emergency under PUR-10.
+Satisfaction with the present supplier, lack of time caused by poor planning, and a discount that ends soon are not valid reasons.
+## 6.2 Form and approval
+The requester completes the single source form. The head of Group Purchasing approves forms up to EUR 100,000. Above that amount the chief financial officer approves. An approved form is valid for one purchase and for no longer than 12 months.
+# 7 After the decision
+All suppliers are told the result within five working days of the decision. A supplier that was not chosen may ask for feedback within 30 days. Feedback covers its own offer only and never the prices of others.
+# 8 Existing agreements
+If a framework agreement already covers the need, the buyer orders under it and no new offers are needed. A framework agreement is put back to competition at least every four years.
+# 9 Related policies
+See PUR-01 for approval, PUR-06 for gifts and conflicts of interest during a tender, and PUR-12 for supplier reviews.

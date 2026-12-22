@@ -1,0 +1,46 @@
+number: PUR-08
+title: Contracts and Signature Authority
+version: 2.0
+effective: 2024-09-01
+applies: All countries
+owner: Legal Department
+---
+# 1 Purpose
+Approval of spending and signature of a contract are two separate steps. This policy explains when a written contract is needed, who may sign it and what it must contain.
+# 2 When a contract is needed
+A purchase order with our standard terms is enough for most goods. A separate written contract is needed when at least one of these points applies:
+- the value is above EUR 75,000;
+- the supplier will process personal data;
+- the agreement runs for more than 12 months;
+- the supplier creates designs, software or other intellectual property for us;
+- the supplier insists on its own terms.
+# 3 Who may sign
+## 3.1 Two signatures
+Every contract is signed by two authorised people. Both must appear in the signature register kept by the Legal Department. An email that says "agreed" can bind the company, so employees who are not in the register must not confirm terms by email.
+| Contract value | First signature | Second signature |
+| Up to EUR 100,000 | Department head | Purchasing manager |
+| EUR 100,001 to EUR 500,000 | Finance director | Head of Group Purchasing |
+| Above EUR 500,000 | Chief financial officer | Chief executive officer |
+## 3.2 Electronic signature
+Contracts are signed in the company's electronic signature tool. A scanned image of a signature is not valid. Contracts for land and buildings, and any contract that must be notarised, are signed on paper.
+# 4 Legal review
+The Legal Department reviews every contract that is not on our template. Standard reviews take eight working days. The department needs the full draft, the approval record and a one-page summary. Contracts under foreign law, other than the law of a country where Brindlemark has a company, need outside counsel.
+# 5 Required clauses
+## 5.1 Liability
+The supplier's liability is never limited to less than twice the yearly value of the contract. There is no limit for intent, gross negligence or injury to people.
+## 5.2 Ending the contract
+Brindlemark must be able to end any contract for convenience with no more than 90 days of notice. Contracts that renew by themselves for more than 12 months at a time are not accepted.
+## 5.3 Price changes
+A price increase is limited to once a year and to the change in the official consumer price index, with a maximum of 4 percent. The supplier gives notice of an increase at least 60 days before it takes effect.
+## 5.4 Intellectual property
+Work that is created for us belongs to Brindlemark from the moment it is paid for. The supplier keeps the rights to tools and materials that it owned before the contract.
+## 5.5 Confidentiality
+Confidentiality duties continue for five years after the contract ends. A separate confidentiality agreement is signed before any drawings or prices are shared with a possible supplier.
+# 6 Changes to a contract
+A change is made in writing and signed at the same level as the original contract. If the new total falls into a higher band of the table in section 3, the signatures of the higher band are needed.
+# 7 Contract register
+The contract owner uploads the signed contract to the register within ten days of signature. The register sends a reminder 120 days before the end date. The owner then decides whether to extend, tender or close the contract.
+# 8 Disputes
+The contract owner informs the Legal Department as soon as a supplier threatens legal action. Nobody else may admit fault or offer a settlement. Disputes above EUR 50,000 are reported to the chief financial officer each month.
+# 9 Related policies
+See PUR-01 for approval of spending, PUR-09 for data protection terms and PUR-11 for how long contracts are kept.

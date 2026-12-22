@@ -1,0 +1,2973 @@
+[
+ {
+  "id": "q001",
+  "split": "test",
+  "kind": "version",
+  "question": "What is the order limit for a team lead?",
+  "country": null,
+  "answer": "EUR 2,500",
+  "key": [
+   "2,500"
+  ],
+  "evidence": [
+   { "file": "PUR-01_v4.pdf", "page": 1, "quote": "Team lead EUR 2,500"
+   }
+  ]
+ },
+ {
+  "id": "q002",
+  "split": "dev",
+  "kind": "version",
+  "question": "How much can a finance director approve under the standard limits?",
+  "country": null,
+  "answer": "EUR 250,000",
+  "key": [
+   "250,000"
+  ],
+  "evidence": [
+   { "file": "PUR-01_v4.pdf", "page": 1, "quote": "Finance director EUR 250,000"
+   }
+  ]
+ },
+ {
+  "id": "q003",
+  "split": "dev",
+  "kind": "version",
+  "question": "For how many days can an approver delegate approval while away?",
+  "country": null,
+  "answer": "Up to 30 calendar days",
+  "key": [
+   "30"
+  ],
+  "evidence": [
+   { "file": "PUR-01_v4.pdf", "page": 3, "quote": "delegate approval in writing for up to 30 calendar days"
+   }
+  ]
+ },
+ {
+  "id": "q004",
+  "split": "dev",
+  "kind": "version",
+  "question": "Within how many days are two orders to one supplier for the same need treated as one order?",
+  "country": null,
+  "answer": "90 days",
+  "key": [
+   "90"
+  ],
+  "evidence": [
+   { "file": "PUR-01_v4.pdf", "page": 2, "quote": "for the same need within 90 days are treated as one order"
+   }
+  ]
+ },
+ {
+  "id": "q005",
+  "split": "test",
+  "kind": "version",
+  "question": "By how much may the value of an approved order rise before it must be approved again?",
+  "country": null,
+  "answer": "10 percent or EUR 5,000, whichever is reached first",
+  "key": [
+   "10",
+   "5,000"
+  ],
+  "evidence": [
+   { "file": "PUR-01_v4.pdf", "page": 2, "quote": "if its value rises by more than 10 percent or by more than EUR 5,000"
+   }
+  ]
+ },
+ {
+  "id": "q006",
+  "split": "test",
+  "kind": "version",
+  "question": "From what cost is equipment treated as a capital purchase?",
+  "country": null,
+  "answer": "More than EUR 10,000, when used for more than three years",
+  "key": [
+   "10,000"
+  ],
+  "evidence": [
+   { "file": "PUR-01_v4.pdf", "page": 3, "quote": "Equipment that costs more than EUR 10,000"
+   }
+  ]
+ },
+ {
+  "id": "q007",
+  "split": "test",
+  "kind": "version",
+  "question": "How many levels below the approver may a delegate be?",
+  "country": null,
+  "answer": "No more than one level",
+  "key": [
+   "one"
+  ],
+  "evidence": [
+   { "file": "PUR-01_v4.pdf", "page": 3, "quote": "no more than one level below the approver"
+   }
+  ]
+ },
+ {
+  "id": "q008",
+  "split": "test",
+  "kind": "table",
+  "question": "Which role has to approve an order of EUR 800,000?",
+  "country": null,
+  "answer": "The chief financial officer",
+  "key": [
+   "chief financial officer"
+  ],
+  "evidence": [
+   { "file": "PUR-01_v4.pdf", "page": 1, "quote": "Chief financial officer EUR 1,000,000"
+   }
+  ]
+ },
+ {
+  "id": "q009",
+  "split": "dev",
+  "kind": "country",
+  "question": "What is the limit for a department manager in India?",
+  "country": "India",
+  "answer": "EUR 8,000",
+  "key": [
+   "8,000"
+  ],
+  "evidence": [
+   { "file": "PUR-01_v4.pdf", "page": 2, "quote": "India EUR 8,000 EUR 35,000 EUR 120,000"
+   }
+  ]
+ },
+ {
+  "id": "q010",
+  "split": "test",
+  "kind": "country",
+  "question": "How much may a finance director in the United Kingdom approve?",
+  "country": "United Kingdom",
+  "answer": "EUR 200,000",
+  "key": [
+   "200,000"
+  ],
+  "evidence": [
+   { "file": "PUR-01_v4.pdf", "page": 2, "quote": "United Kingdom EUR 12,000 EUR 60,000 EUR 200,000"
+   }
+  ]
+ },
+ {
+  "id": "q011",
+  "split": "dev",
+  "kind": "country",
+  "question": "What is the approval limit of a department head in Germany?",
+  "country": "Germany",
+  "answer": "EUR 50,000",
+  "key": [
+   "50,000"
+  ],
+  "evidence": [
+   { "file": "PUR-01_v4.pdf", "page": 2, "quote": "Germany EUR 15,000 EUR 50,000 EUR 250,000"
+   }
+  ]
+ },
+ {
+  "id": "q012",
+  "split": "test",
+  "kind": "plain",
+  "question": "What happens when an approver has not decided after five working days?",
+  "country": null,
+  "answer": "The request goes to the next approver in the table",
+  "key": [
+   "next approver"
+  ],
+  "evidence": [
+   { "file": "PUR-01_v4.pdf", "page": 3, "quote": "After five working days without a decision, the purchasing system sends the request to the next approver"
+   }
+  ]
+ },
+ {
+  "id": "q013",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "If my boss does not reply, can I assume the answer is yes?",
+  "country": null,
+  "answer": "No, silence is never approval",
+  "key": [
+   "no"
+  ],
+  "evidence": [
+   { "file": "PUR-01_v4.pdf", "page": 3, "quote": "Silence is never treated as approval"
+   }
+  ]
+ },
+ {
+  "id": "q014",
+  "split": "test",
+  "kind": "plain",
+  "question": "What happens after a second breach within 12 months?",
+  "country": null,
+  "answer": "Purchasing rights are lost for six months",
+  "key": [
+   "six months"
+  ],
+  "evidence": [
+   { "file": "PUR-01_v4.pdf", "page": 3, "quote": "leads to the loss of purchasing rights for six months"
+   }
+  ]
+ },
+ {
+  "id": "q015",
+  "split": "dev",
+  "kind": "plain",
+  "question": "Which exchange rate is used for orders in another currency?",
+  "country": null,
+  "answer": "The rate Treasury publishes on the first working day of the month",
+  "key": [
+   "treasury"
+  ],
+  "evidence": [
+   { "file": "PUR-01_v4.pdf", "page": 2, "quote": "the rate that Treasury publishes on the first working day of each month"
+   }
+  ]
+ },
+ {
+  "id": "q016",
+  "split": "dev",
+  "kind": "paraphrase",
+  "question": "Can I sign off on something my wife asked for?",
+  "country": null,
+  "answer": "No, it goes to the approver one level higher",
+  "key": [
+   "no"
+  ],
+  "evidence": [
+   { "file": "PUR-01_v4.pdf", "page": 3, "quote": "was requested by a member of their household"
+   }
+  ]
+ },
+ {
+  "id": "q017",
+  "split": "dev",
+  "kind": "plain",
+  "question": "Who may release a vendor that was blocked by a possible sanctions match?",
+  "country": null,
+  "answer": "Only the Compliance Officer",
+  "key": [
+   "compliance officer"
+  ],
+  "evidence": [
+   { "file": "PUR-02_v2.pdf", "page": 2, "quote": "only the Compliance Officer may release it"
+   }
+  ]
+ },
+ {
+  "id": "q018",
+  "split": "test",
+  "kind": "plain",
+  "question": "How often are medium-risk vendors reviewed?",
+  "country": null,
+  "answer": "Every 24 months",
+  "key": [
+   "24"
+  ],
+  "evidence": [
+   { "file": "PUR-02_v2.pdf", "page": 2, "quote": "medium-risk vendors every 24 months"
+   }
+  ]
+ },
+ {
+  "id": "q019",
+  "split": "test",
+  "kind": "plain",
+  "question": "How long is a payment held after new bank details are approved?",
+  "country": null,
+  "answer": "Seven calendar days",
+  "key": [
+   "seven"
+  ],
+  "evidence": [
+   { "file": "PUR-02_v2.pdf", "page": 2, "quote": "No payment is made to the new account for seven calendar days after approval"
+   }
+  ]
+ },
+ {
+  "id": "q020",
+  "split": "dev",
+  "kind": "paraphrase",
+  "question": "Which phone line should we ring when someone emails us different account information?",
+  "country": null,
+  "answer": "A number already in the vendor register, never one in the request",
+  "key": [
+   "register"
+  ],
+  "evidence": [
+   { "file": "PUR-02_v2.pdf", "page": 2, "quote": "using a number that was already in the vendor register before the request arrived"
+   }
+  ]
+ },
+ {
+  "id": "q021",
+  "split": "dev",
+  "kind": "table",
+  "question": "When does a vendor have to provide audited accounts?",
+  "country": null,
+  "answer": "When expected spend is above EUR 100,000",
+  "key": [
+   "100,000"
+  ],
+  "evidence": [
+   { "file": "PUR-02_v2.pdf", "page": 1, "quote": "Audited accounts for two years Expected spend above EUR 100,000"
+   }
+  ]
+ },
+ {
+  "id": "q022",
+  "split": "dev",
+  "kind": "table",
+  "question": "From what spend does a vendor need a signed supplier code of conduct?",
+  "country": null,
+  "answer": "Above EUR 10,000",
+  "key": [
+   "10,000"
+  ],
+  "evidence": [
+   { "file": "PUR-02_v2.pdf", "page": 1, "quote": "Signed supplier code of conduct Expected spend above EUR 10,000"
+   }
+  ]
+ },
+ {
+  "id": "q023",
+  "split": "test",
+  "kind": "country",
+  "question": "Which extra document does a new vendor from the United States provide?",
+  "country": "United States",
+  "answer": "Form W-9",
+  "key": [
+   "w-9"
+  ],
+  "evidence": [
+   { "file": "PUR-02_v2.pdf", "page": 2, "quote": "United States Form W-9"
+   }
+  ]
+ },
+ {
+  "id": "q024",
+  "split": "test",
+  "kind": "country",
+  "question": "Which extra documents does a vendor in India need?",
+  "country": "India",
+  "answer": "PAN card and GST certificate",
+  "key": [
+   "pan",
+   "gst"
+  ],
+  "evidence": [
+   { "file": "PUR-02_v2.pdf", "page": 2, "quote": "India PAN card and GST certificate"
+   }
+  ]
+ },
+ {
+  "id": "q025",
+  "split": "test",
+  "kind": "country",
+  "question": "What extra document must a German vendor send during onboarding?",
+  "country": "Germany",
+  "answer": "An extract from the commercial register",
+  "key": [
+   "commercial register"
+  ],
+  "evidence": [
+   { "file": "PUR-02_v2.pdf", "page": 2, "quote": "Germany Extract from the commercial register"
+   }
+  ]
+ },
+ {
+  "id": "q026",
+  "split": "dev",
+  "kind": "plain",
+  "question": "What is the highest payment allowed for a one-time vendor?",
+  "country": null,
+  "answer": "EUR 1,500",
+  "key": [
+   "1,500"
+  ],
+  "evidence": [
+   { "file": "PUR-02_v2.pdf", "page": 3, "quote": "for no more than EUR 1,500, may be entered as a one-time vendor"
+   }
+  ]
+ },
+ {
+  "id": "q027",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "What if a small firm would depend on us for half its income?",
+  "country": null,
+  "answer": "The sponsor writes an exit plan before approval",
+  "key": [
+   "exit plan"
+  ],
+  "evidence": [
+   { "file": "PUR-02_v2.pdf", "page": 2, "quote": "more than 40 percent of a vendor's yearly revenue"
+   }
+  ]
+ },
+ {
+  "id": "q028",
+  "split": "dev",
+  "kind": "plain",
+  "question": "After how many months without orders or payments is a vendor made inactive?",
+  "country": null,
+  "answer": "18 months",
+  "key": [
+   "18"
+  ],
+  "evidence": [
+   { "file": "PUR-02_v2.pdf", "page": 3, "quote": "no orders and no payments for 18 months is made inactive"
+   }
+  ]
+ },
+ {
+  "id": "q029",
+  "split": "dev",
+  "kind": "plain",
+  "question": "How long does a standard request to add a vendor take?",
+  "country": null,
+  "answer": "Five working days",
+  "key": [
+   "five"
+  ],
+  "evidence": [
+   { "file": "PUR-02_v2.pdf", "page": 2, "quote": "within five working days of receiving all documents"
+   }
+  ]
+ },
+ {
+  "id": "q030",
+  "split": "dev",
+  "kind": "plain",
+  "question": "Which owners of a vendor are screened against sanctions lists?",
+  "country": null,
+  "answer": "Owners with 25 percent or more of the shares",
+  "key": [
+   "25"
+  ],
+  "evidence": [
+   { "file": "PUR-02_v2.pdf", "page": 2, "quote": "every owner with 25 percent or more of the shares"
+   }
+  ]
+ },
+ {
+  "id": "q031",
+  "split": "dev",
+  "kind": "table",
+  "question": "How many offers are needed for a purchase of EUR 30,000?",
+  "country": null,
+  "answer": "Three written offers",
+  "key": [
+   "three"
+  ],
+  "evidence": [
+   { "file": "PUR-03_v2.pdf", "page": 1, "quote": "EUR 5,001 to EUR 50,000 Three written offers"
+   }
+  ]
+ },
+ {
+  "id": "q032",
+  "split": "dev",
+  "kind": "table",
+  "question": "How many suppliers must be invited to a formal tender?",
+  "country": null,
+  "answer": "Five suppliers",
+  "key": [
+   "five"
+  ],
+  "evidence": [
+   { "file": "PUR-03_v2.pdf", "page": 1, "quote": "Above EUR 200,000 Formal tender, five suppliers invited"
+   }
+  ]
+ },
+ {
+  "id": "q033",
+  "split": "test",
+  "kind": "table",
+  "question": "What kind of competition is needed for a purchase of EUR 120,000?",
+  "country": null,
+  "answer": "A request for proposal with four suppliers invited",
+  "key": [
+   "request for proposal"
+  ],
+  "evidence": [
+   { "file": "PUR-03_v2.pdf", "page": 1, "quote": "EUR 50,001 to EUR 200,000 Request for proposal, four suppliers invited"
+   }
+  ]
+ },
+ {
+  "id": "q034",
+  "split": "test",
+  "kind": "plain",
+  "question": "How much time do suppliers have to answer a formal tender?",
+  "country": null,
+  "answer": "At least 20 working days",
+  "key": [
+   "20"
+  ],
+  "evidence": [
+   { "file": "PUR-03_v2.pdf", "page": 1, "quote": "at least 20 working days to answer a formal tender"
+   }
+  ]
+ },
+ {
+  "id": "q035",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "A bidder uploaded two minutes past the deadline. Do we still look at it?",
+  "country": null,
+  "answer": "No, unless the portal was out of service",
+  "key": [
+   "no"
+  ],
+  "evidence": [
+   { "file": "PUR-03_v2.pdf", "page": 2, "quote": "An offer that arrives late is not considered"
+   }
+  ]
+ },
+ {
+  "id": "q036",
+  "split": "dev",
+  "kind": "table",
+  "question": "What is the normal weight for delivery and service when offers are scored?",
+  "country": null,
+  "answer": "20 percent",
+  "key": [
+   "20"
+  ],
+  "evidence": [
+   { "file": "PUR-03_v2.pdf", "page": 2, "quote": "Delivery and service 20 percent"
+   }
+  ]
+ },
+ {
+  "id": "q037",
+  "split": "dev",
+  "kind": "plain",
+  "question": "What is the lowest share of the total score that price can have?",
+  "country": null,
+  "answer": "40 percent",
+  "key": [
+   "40"
+  ],
+  "evidence": [
+   { "file": "PUR-03_v2.pdf", "page": 2, "quote": "Price must count for at least 40 percent of the total score"
+   }
+  ]
+ },
+ {
+  "id": "q038",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "We really like our current partner. Is that enough to skip the bidding?",
+  "country": null,
+  "answer": "No, that is not a valid reason",
+  "key": [
+   "no"
+  ],
+  "evidence": [
+   { "file": "PUR-03_v2.pdf", "page": 2, "quote": "Satisfaction with the present supplier"
+   }
+  ]
+ },
+ {
+  "id": "q039",
+  "split": "test",
+  "kind": "plain",
+  "question": "Up to what amount may the head of Group Purchasing approve a single source form?",
+  "country": null,
+  "answer": "EUR 100,000",
+  "key": [
+   "100,000"
+  ],
+  "evidence": [
+   { "file": "PUR-03_v2.pdf", "page": 2, "quote": "The head of Group Purchasing approves forms up to EUR 100,000"
+   }
+  ]
+ },
+ {
+  "id": "q040",
+  "split": "test",
+  "kind": "plain",
+  "question": "How often is a framework agreement put back to competition?",
+  "country": null,
+  "answer": "At least every four years",
+  "key": [
+   "four"
+  ],
+  "evidence": [
+   { "file": "PUR-03_v2.pdf", "page": 3, "quote": "put back to competition at least every four years"
+   }
+  ]
+ },
+ {
+  "id": "q041",
+  "split": "dev",
+  "kind": "paraphrase",
+  "question": "How long do losing companies have to request an explanation?",
+  "country": null,
+  "answer": "30 days",
+  "key": [
+   "30"
+  ],
+  "evidence": [
+   { "file": "PUR-03_v2.pdf", "page": 3, "quote": "may ask for feedback within 30 days"
+   }
+  ]
+ },
+ {
+  "id": "q042",
+  "split": "dev",
+  "kind": "plain",
+  "question": "From what amount does a purchase need a requisition?",
+  "country": null,
+  "answer": "Above EUR 500",
+  "key": [
+   "500"
+  ],
+  "evidence": [
+   { "file": "PUR-03_v2.pdf", "page": 1, "quote": "Every purchase above EUR 500 starts with a purchase requisition"
+   }
+  ]
+ },
+ {
+  "id": "q043",
+  "split": "test",
+  "kind": "plain",
+  "question": "How many people score the offers in a formal tender?",
+  "country": null,
+  "answer": "At least three",
+  "key": [
+   "three"
+  ],
+  "evidence": [
+   { "file": "PUR-03_v2.pdf", "page": 2, "quote": "At least three people score the offers"
+   }
+  ]
+ },
+ {
+  "id": "q044",
+  "split": "test",
+  "kind": "table",
+  "question": "What tolerance applies to the unit price on an invoice?",
+  "country": null,
+  "answer": "2 percent or EUR 50 per line, whichever is smaller",
+  "key": [
+   "2",
+   "50"
+  ],
+  "evidence": [
+   { "file": "PUR-04_v3.pdf", "page": 1, "quote": "Unit price 2 percent EUR 50"
+   }
+  ]
+ },
+ {
+  "id": "q045",
+  "split": "test",
+  "kind": "table",
+  "question": "How much freight that is not on the order is accepted without review?",
+  "country": null,
+  "answer": "5 percent of the order, at most EUR 100",
+  "key": [
+   "5",
+   "100"
+  ],
+  "evidence": [
+   { "file": "PUR-04_v3.pdf", "page": 1, "quote": "Freight not on the order 5 percent of order EUR 100"
+   }
+  ]
+ },
+ {
+  "id": "q046",
+  "split": "test",
+  "kind": "plain",
+  "question": "What is the standard payment term?",
+  "country": null,
+  "answer": "45 days from receipt of a correct invoice",
+  "key": [
+   "45"
+  ],
+  "evidence": [
+   { "file": "PUR-04_v3.pdf", "page": 2, "quote": "The standard term is 45 days from receipt of a correct invoice"
+   }
+  ]
+ },
+ {
+  "id": "q047",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "How quickly does a company with a tiny workforce get its money?",
+  "country": null,
+  "answer": "Within 30 days",
+  "key": [
+   "30"
+  ],
+  "evidence": [
+   { "file": "PUR-04_v3.pdf", "page": 2, "quote": "Small suppliers with fewer than 50 employees are paid within 30 days"
+   }
+  ]
+ },
+ {
+  "id": "q048",
+  "split": "test",
+  "kind": "country",
+  "question": "What is the longest payment term allowed in the United States?",
+  "country": "United States",
+  "answer": "75 days",
+  "key": [
+   "75"
+  ],
+  "evidence": [
+   { "file": "PUR-04_v3.pdf", "page": 2, "quote": "United States 75 days"
+   }
+  ]
+ },
+ {
+  "id": "q049",
+  "split": "dev",
+  "kind": "country",
+  "question": "What is the longest payment term for registered small enterprises in India?",
+  "country": "India",
+  "answer": "45 days",
+  "key": [
+   "45"
+  ],
+  "evidence": [
+   { "file": "PUR-04_v3.pdf", "page": 2, "quote": "India 45 days for registered small enterprises"
+   }
+  ]
+ },
+ {
+  "id": "q050",
+  "split": "test",
+  "kind": "plain",
+  "question": "On which days are payment runs made?",
+  "country": null,
+  "answer": "Tuesday and Thursday",
+  "key": [
+   "tuesday",
+   "thursday"
+  ],
+  "evidence": [
+   { "file": "PUR-04_v3.pdf", "page": 3, "quote": "Payments are made every Tuesday and Thursday"
+   }
+  ]
+ },
+ {
+  "id": "q051",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "A bill came in and our reference is missing from it. What do we do with it?",
+  "country": null,
+  "answer": "Return it to the supplier; it does not count as received",
+  "key": [
+   "return"
+  ],
+  "evidence": [
+   { "file": "PUR-04_v3.pdf", "page": 1, "quote": "An invoice without an order number is returned to the supplier"
+   }
+  ]
+ },
+ {
+  "id": "q052",
+  "split": "dev",
+  "kind": "plain",
+  "question": "How much may be paid in advance without a bank guarantee?",
+  "country": null,
+  "answer": "EUR 5,000",
+  "key": [
+   "5,000"
+  ],
+  "evidence": [
+   { "file": "PUR-04_v3.pdf", "page": 3, "quote": "Without a guarantee, an advance is limited to EUR 5,000"
+   }
+  ]
+ },
+ {
+  "id": "q053",
+  "split": "dev",
+  "kind": "plain",
+  "question": "How long does the buyer have to deal with a blocked invoice?",
+  "country": null,
+  "answer": "Five working days",
+  "key": [
+   "five"
+  ],
+  "evidence": [
+   { "file": "PUR-04_v3.pdf", "page": 2, "quote": "The buyer has five working days to correct the order"
+   }
+  ]
+ },
+ {
+  "id": "q054",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "How do we prove a consultant actually performed the job before the bill is settled?",
+  "country": null,
+  "answer": "A timesheet or an acceptance note, confirmed in the system",
+  "key": [
+   "timesheet"
+  ],
+  "evidence": [
+   { "file": "PUR-04_v3.pdf", "page": 2, "quote": "attaches a timesheet or an acceptance note"
+   }
+  ]
+ },
+ {
+  "id": "q055",
+  "split": "test",
+  "kind": "plain",
+  "question": "Which costs can be invoiced without a purchase order?",
+  "country": null,
+  "answer": "Rent, utilities, insurance premiums, court fees and subscriptions below EUR 300 a year",
+  "key": [
+   "rent",
+   "utilities"
+  ],
+  "evidence": [
+   { "file": "PUR-04_v3.pdf", "page": 2, "quote": "These are rent, utilities, insurance premiums, court fees and subscriptions below EUR 300 a year"
+   }
+  ]
+ },
+ {
+  "id": "q056",
+  "split": "test",
+  "kind": "plain",
+  "question": "How often are supplier statements compared with our records?",
+  "country": null,
+  "answer": "Every quarter for the 50 largest suppliers",
+  "key": [
+   "quarter"
+  ],
+  "evidence": [
+   { "file": "PUR-04_v3.pdf", "page": 3, "quote": "every quarter for the 50 largest suppliers"
+   }
+  ]
+ },
+ {
+  "id": "q057",
+  "split": "test",
+  "kind": "table",
+  "question": "How soon must chemicals and gases be inspected?",
+  "country": null,
+  "answer": "Within 1 working day",
+  "key": [
+   "1"
+  ],
+  "evidence": [
+   { "file": "PUR-05_v2.pdf", "page": 2, "quote": "Chemicals and gases 1 working day"
+   }
+  ]
+ },
+ {
+  "id": "q058",
+  "split": "test",
+  "kind": "table",
+  "question": "How quickly must refrigerated goods be inspected?",
+  "country": null,
+  "answer": "Within 2 hours",
+  "key": [
+   "2 hours"
+  ],
+  "evidence": [
+   { "file": "PUR-05_v2.pdf", "page": 2, "quote": "Refrigerated goods 2 hours"
+   }
+  ]
+ },
+ {
+  "id": "q059",
+  "split": "dev",
+  "kind": "table",
+  "question": "How long do we have to send back a wrong item?",
+  "country": null,
+  "answer": "14 days",
+  "key": [
+   "14"
+  ],
+  "evidence": [
+   { "file": "PUR-05_v2.pdf", "page": 2, "quote": "Wrong item delivered 14 days"
+   }
+  ]
+ },
+ {
+  "id": "q060",
+  "split": "test",
+  "kind": "table",
+  "question": "How long do we have to return goods damaged in transport?",
+  "country": null,
+  "answer": "7 days",
+  "key": [
+   "7"
+  ],
+  "evidence": [
+   { "file": "PUR-05_v2.pdf", "page": 2, "quote": "Damaged in transport 7 days"
+   }
+  ]
+ },
+ {
+  "id": "q061",
+  "split": "test",
+  "kind": "plain",
+  "question": "What excess delivery is accepted for bulk materials?",
+  "country": null,
+  "answer": "Up to 3 percent",
+  "key": [
+   "3"
+  ],
+  "evidence": [
+   { "file": "PUR-05_v2.pdf", "page": 1, "quote": "An excess of up to 3 percent is accepted for bulk materials"
+   }
+  ]
+ },
+ {
+  "id": "q062",
+  "split": "test",
+  "kind": "plain",
+  "question": "How many items are sampled from a delivery of more than 200 identical items?",
+  "country": null,
+  "answer": "5 percent, at least 10 items",
+  "key": [
+   "5",
+   "10"
+  ],
+  "evidence": [
+   { "file": "PUR-05_v2.pdf", "page": 2, "quote": "a sample of 5 percent, with a minimum of 10 items"
+   }
+  ]
+ },
+ {
+  "id": "q063",
+  "split": "test",
+  "kind": "plain",
+  "question": "How high may a restocking fee be before the department head must agree?",
+  "country": null,
+  "answer": "15 percent",
+  "key": [
+   "15"
+  ],
+  "evidence": [
+   { "file": "PUR-05_v2.pdf", "page": 2, "quote": "A restocking fee of up to 15 percent may be accepted by the buyer"
+   }
+  ]
+ },
+ {
+  "id": "q064",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "Can we send old laptop power packs back to the maker by regular mail?",
+  "country": null,
+  "answer": "No, a carrier with a dangerous goods licence is needed",
+  "key": [
+   "no"
+  ],
+  "evidence": [
+   { "file": "PUR-05_v2.pdf", "page": 3, "quote": "These goods may never be sent by ordinary post"
+   }
+  ]
+ },
+ {
+  "id": "q065",
+  "split": "dev",
+  "kind": "plain",
+  "question": "In which month is the complete stock counted?",
+  "country": null,
+  "answer": "November",
+  "key": [
+   "november"
+  ],
+  "evidence": [
+   { "file": "PUR-05_v2.pdf", "page": 3, "quote": "counts its complete stock once a year, in November"
+   }
+  ]
+ },
+ {
+  "id": "q066",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "What must be done to a broken computer before it is scrapped?",
+  "country": null,
+  "answer": "The IT department wipes it",
+  "key": [
+   "wipe"
+  ],
+  "evidence": [
+   { "file": "PUR-05_v2.pdf", "page": 3, "quote": "Equipment with a memory is wiped by the IT department first"
+   }
+  ]
+ },
+ {
+  "id": "q067",
+  "split": "dev",
+  "kind": "plain",
+  "question": "How long is a delivery without an order number held in quarantine?",
+  "country": null,
+  "answer": "Up to three working days",
+  "key": [
+   "three"
+  ],
+  "evidence": [
+   { "file": "PUR-05_v2.pdf", "page": 1, "quote": "held in the quarantine area for up to three working days"
+   }
+  ]
+ },
+ {
+  "id": "q068",
+  "split": "dev",
+  "kind": "paraphrase",
+  "question": "Is it possible to give back parts that were built to our specification?",
+  "country": null,
+  "answer": "Only if they are faulty",
+  "key": [
+   "faulty"
+  ],
+  "evidence": [
+   { "file": "PUR-05_v2.pdf", "page": 2, "quote": "Items made to our own drawings"
+   }
+  ]
+ },
+ {
+  "id": "q069",
+  "split": "test",
+  "kind": "country",
+  "question": "What is the yearly gift limit for employees in India?",
+  "country": "India",
+  "answer": "EUR 25",
+  "key": [
+   "25"
+  ],
+  "evidence": [
+   { "file": "PUR-06_v3.pdf", "page": 2, "quote": "India EUR 25 EUR 30"
+   }
+  ]
+ },
+ {
+  "id": "q070",
+  "split": "dev",
+  "kind": "country",
+  "question": "How much may a meal from a supplier cost per person in Germany?",
+  "country": "Germany",
+  "answer": "EUR 60",
+  "key": [
+   "60"
+  ],
+  "evidence": [
+   { "file": "PUR-06_v3.pdf", "page": 2, "quote": "Germany EUR 35 EUR 60"
+   }
+  ]
+ },
+ {
+  "id": "q071",
+  "split": "test",
+  "kind": "country",
+  "question": "What value of gifts may an employee in the United Kingdom accept from one supplier in a year?",
+  "country": "United Kingdom",
+  "answer": "EUR 50",
+  "key": [
+   "50"
+  ],
+  "evidence": [
+   { "file": "PUR-06_v3.pdf", "page": 2, "quote": "United Kingdom EUR 50 EUR 70"
+   }
+  ]
+ },
+ {
+  "id": "q072",
+  "split": "dev",
+  "kind": "paraphrase",
+  "question": "A seller offered me an Amazon voucher. May I keep it?",
+  "country": null,
+  "answer": "No, gift cards are never accepted",
+  "key": [
+   "no"
+  ],
+  "evidence": [
+   { "file": "PUR-06_v3.pdf", "page": 2, "quote": "Cash, gift cards, loans, personal discounts and holidays are never accepted"
+   }
+  ]
+ },
+ {
+  "id": "q073",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "My brother owns a firm we buy from. How soon do I have to tell someone?",
+  "country": null,
+  "answer": "Within five working days",
+  "key": [
+   "five"
+  ],
+  "evidence": [
+   { "file": "PUR-06_v3.pdf", "page": 1, "quote": "within five working days of learning about it"
+   }
+  ]
+ },
+ {
+  "id": "q074",
+  "split": "test",
+  "kind": "plain",
+  "question": "How long must a former employee wait before representing a supplier in talks with us?",
+  "country": null,
+  "answer": "12 months",
+  "key": [
+   "12"
+  ],
+  "evidence": [
+   { "file": "PUR-06_v3.pdf", "page": 3, "quote": "A person who left Brindlemark less than 12 months ago may not represent a supplier"
+   }
+  ]
+ },
+ {
+  "id": "q075",
+  "split": "test",
+  "kind": "plain",
+  "question": "What shareholding in a listed supplier counts as a conflict of interest?",
+  "country": null,
+  "answer": "More than 1 percent",
+  "key": [
+   "1 percent"
+  ],
+  "evidence": [
+   { "file": "PUR-06_v3.pdf", "page": 1, "quote": "an employee holds more than 1 percent of a listed supplier"
+   }
+  ]
+ },
+ {
+  "id": "q076",
+  "split": "test",
+  "kind": "plain",
+  "question": "What may members of the evaluation team accept from a bidder during a tender?",
+  "country": null,
+  "answer": "Nothing",
+  "key": [
+   "nothing"
+  ],
+  "evidence": [
+   { "file": "PUR-06_v3.pdf", "page": 2, "quote": "accept nothing from any bidder, not even a coffee or a meal"
+   }
+  ]
+ },
+ {
+  "id": "q077",
+  "split": "test",
+  "kind": "plain",
+  "question": "For how long is a supplier that offers a bribe blocked?",
+  "country": null,
+  "answer": "At least five years",
+  "key": [
+   "five"
+  ],
+  "evidence": [
+   { "file": "PUR-06_v3.pdf", "page": 3, "quote": "blocked for at least five years"
+   }
+  ]
+ },
+ {
+  "id": "q078",
+  "split": "dev",
+  "kind": "paraphrase",
+  "question": "Who covers airfare and lodging when a vendor invites us to see its plant?",
+  "country": null,
+  "answer": "Brindlemark pays",
+  "key": [
+   "brindlemark"
+  ],
+  "evidence": [
+   { "file": "PUR-06_v3.pdf", "page": 3, "quote": "Brindlemark always pays for flights and hotels"
+   }
+  ]
+ },
+ {
+  "id": "q079",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "Can I raise a worry about a colleague anonymously?",
+  "country": null,
+  "answer": "Yes",
+  "key": [
+   "yes"
+  ],
+  "evidence": [
+   { "file": "PUR-06_v3.pdf", "page": 3, "quote": "Reports can be made without giving a name"
+   }
+  ]
+ },
+ {
+  "id": "q080",
+  "split": "test",
+  "kind": "plain",
+  "question": "What happens to gifts that are handed to the Compliance Office?",
+  "country": null,
+  "answer": "They are raffled in December and the money goes to charity",
+  "key": [
+   "raffle",
+   "charity"
+  ],
+  "evidence": [
+   { "file": "PUR-06_v3.pdf", "page": 2, "quote": "Such gifts are raffled each December and the money goes to charity"
+   }
+  ]
+ },
+ {
+  "id": "q081",
+  "split": "dev",
+  "kind": "table",
+  "question": "What is the monthly limit of a standard purchasing card?",
+  "country": null,
+  "answer": "EUR 4,000",
+  "key": [
+   "4,000"
+  ],
+  "evidence": [
+   { "file": "PUR-07_v2.pdf", "page": 1, "quote": "Standard EUR 750 EUR 4,000"
+   }
+  ]
+ },
+ {
+  "id": "q082",
+  "split": "test",
+  "kind": "table",
+  "question": "How much can a site manager card spend in one purchase?",
+  "country": null,
+  "answer": "EUR 2,000",
+  "key": [
+   "2,000"
+  ],
+  "evidence": [
+   { "file": "PUR-07_v2.pdf", "page": 1, "quote": "Site manager EUR 2,000 EUR 12,000"
+   }
+  ]
+ },
+ {
+  "id": "q083",
+  "split": "test",
+  "kind": "table",
+  "question": "What is the monthly limit for the event team card?",
+  "country": null,
+  "answer": "EUR 20,000",
+  "key": [
+   "20,000"
+  ],
+  "evidence": [
+   { "file": "PUR-07_v2.pdf", "page": 1, "quote": "Event team EUR 3,000 EUR 20,000"
+   }
+  ]
+ },
+ {
+  "id": "q084",
+  "split": "test",
+  "kind": "plain",
+  "question": "How long must an employee have worked here before getting a purchasing card?",
+  "country": null,
+  "answer": "Six months",
+  "key": [
+   "six"
+  ],
+  "evidence": [
+   { "file": "PUR-07_v2.pdf", "page": 1, "quote": "An employee may hold a card after six months of service"
+   }
+  ]
+ },
+ {
+  "id": "q085",
+  "split": "dev",
+  "kind": "paraphrase",
+  "question": "Can I pay for an app subscription with the corporate plastic?",
+  "country": null,
+  "answer": "No, software may not be bought by card",
+  "key": [
+   "no"
+  ],
+  "evidence": [
+   { "file": "PUR-07_v2.pdf", "page": 2, "quote": "software of any kind, including free trials that need a card number"
+   }
+  ]
+ },
+ {
+  "id": "q086",
+  "split": "test",
+  "kind": "plain",
+  "question": "For how long can Treasury raise a card limit?",
+  "country": null,
+  "answer": "Up to 14 days",
+  "key": [
+   "14"
+  ],
+  "evidence": [
+   { "file": "PUR-07_v2.pdf", "page": 1, "quote": "Treasury can raise a limit for up to 14 days"
+   }
+  ]
+ },
+ {
+  "id": "q087",
+  "split": "dev",
+  "kind": "plain",
+  "question": "How many missing receipts lead to suspension of the card?",
+  "country": null,
+  "answer": "More than two in six months",
+  "key": [
+   "two"
+  ],
+  "evidence": [
+   { "file": "PUR-07_v2.pdf", "page": 2, "quote": "More than two missing receipts in six months leads to suspension of the card"
+   }
+  ]
+ },
+ {
+  "id": "q088",
+  "split": "dev",
+  "kind": "plain",
+  "question": "On which day does the card statement close?",
+  "country": null,
+  "answer": "The 25th of each month",
+  "key": [
+   "25"
+  ],
+  "evidence": [
+   { "file": "PUR-07_v2.pdf", "page": 2, "quote": "The statement closes on the 25th of each month"
+   }
+  ]
+ },
+ {
+  "id": "q089",
+  "split": "dev",
+  "kind": "paraphrase",
+  "question": "I accidentally bought groceries for my family on it. What now?",
+  "country": null,
+  "answer": "Tell Treasury within two working days and repay it from the next salary",
+  "key": [
+   "treasury",
+   "two"
+  ],
+  "evidence": [
+   { "file": "PUR-07_v2.pdf", "page": 2, "quote": "informs Treasury within two working days and repays the amount from the next salary"
+   }
+  ]
+ },
+ {
+  "id": "q090",
+  "split": "dev",
+  "kind": "plain",
+  "question": "For how long does the bank accept a dispute about a card charge?",
+  "country": null,
+  "answer": "60 days after the statement date",
+  "key": [
+   "60"
+  ],
+  "evidence": [
+   { "file": "PUR-07_v2.pdf", "page": 2, "quote": "The bank accepts disputes for up to 60 days after the statement date"
+   }
+  ]
+ },
+ {
+  "id": "q091",
+  "split": "dev",
+  "kind": "plain",
+  "question": "What share of card statements does Internal Audit examine?",
+  "country": null,
+  "answer": "10 percent each quarter",
+  "key": [
+   "10"
+  ],
+  "evidence": [
+   { "file": "PUR-07_v2.pdf", "page": 2, "quote": "Internal Audit examines a random 10 percent of statements each quarter"
+   }
+  ]
+ },
+ {
+  "id": "q092",
+  "split": "dev",
+  "kind": "table",
+  "question": "Who gives the second signature on a contract worth EUR 300,000?",
+  "country": null,
+  "answer": "The head of Group Purchasing",
+  "key": [
+   "head of group purchasing"
+  ],
+  "evidence": [
+   { "file": "PUR-08_v2.pdf", "page": 1, "quote": "EUR 100,001 to EUR 500,000 Finance director Head of Group Purchasing"
+   }
+  ]
+ },
+ {
+  "id": "q093",
+  "split": "dev",
+  "kind": "table",
+  "question": "Who signs a contract above EUR 500,000?",
+  "country": null,
+  "answer": "The chief financial officer and the chief executive officer",
+  "key": [
+   "chief financial officer",
+   "chief executive officer"
+  ],
+  "evidence": [
+   { "file": "PUR-08_v2.pdf", "page": 1, "quote": "Above EUR 500,000 Chief financial officer Chief executive officer"
+   }
+  ]
+ },
+ {
+  "id": "q094",
+  "split": "test",
+  "kind": "plain",
+  "question": "Above what value is a separate written contract needed?",
+  "country": null,
+  "answer": "EUR 75,000",
+  "key": [
+   "75,000"
+  ],
+  "evidence": [
+   { "file": "PUR-08_v2.pdf", "page": 1, "quote": "the value is above EUR 75,000"
+   }
+  ]
+ },
+ {
+  "id": "q095",
+  "split": "test",
+  "kind": "plain",
+  "question": "How long does a standard legal review of a contract take?",
+  "country": null,
+  "answer": "Eight working days",
+  "key": [
+   "eight"
+  ],
+  "evidence": [
+   { "file": "PUR-08_v2.pdf", "page": 2, "quote": "Standard reviews take eight working days"
+   }
+  ]
+ },
+ {
+  "id": "q096",
+  "split": "dev",
+  "kind": "plain",
+  "question": "What is the longest notice period for ending a contract for convenience?",
+  "country": null,
+  "answer": "90 days",
+  "key": [
+   "90"
+  ],
+  "evidence": [
+   { "file": "PUR-08_v2.pdf", "page": 2, "quote": "for convenience with no more than 90 days of notice"
+   }
+  ]
+ },
+ {
+  "id": "q097",
+  "split": "test",
+  "kind": "plain",
+  "question": "What is the maximum yearly price increase in a contract?",
+  "country": null,
+  "answer": "4 percent",
+  "key": [
+   "4"
+  ],
+  "evidence": [
+   { "file": "PUR-08_v2.pdf", "page": 2, "quote": "with a maximum of 4 percent"
+   }
+  ]
+ },
+ {
+  "id": "q098",
+  "split": "dev",
+  "kind": "paraphrase",
+  "question": "Who owns the designs that an agency makes on our behalf?",
+  "country": null,
+  "answer": "Brindlemark, once the work is paid for",
+  "key": [
+   "brindlemark"
+  ],
+  "evidence": [
+   { "file": "PUR-08_v2.pdf", "page": 2, "quote": "Work that is created for us belongs to Brindlemark from the moment it is paid for"
+   }
+  ]
+ },
+ {
+  "id": "q099",
+  "split": "test",
+  "kind": "plain",
+  "question": "How long do confidentiality duties last after a contract ends?",
+  "country": null,
+  "answer": "Five years",
+  "key": [
+   "five"
+  ],
+  "evidence": [
+   { "file": "PUR-08_v2.pdf", "page": 2, "quote": "Confidentiality duties continue for five years after the contract ends"
+   }
+  ]
+ },
+ {
+  "id": "q100",
+  "split": "test",
+  "kind": "plain",
+  "question": "When does the contract register send a reminder?",
+  "country": null,
+  "answer": "120 days before the end date",
+  "key": [
+   "120"
+  ],
+  "evidence": [
+   { "file": "PUR-08_v2.pdf", "page": 2, "quote": "a reminder 120 days before the end date"
+   }
+  ]
+ },
+ {
+  "id": "q101",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "Is a photo of my autograph pasted into the PDF good enough?",
+  "country": null,
+  "answer": "No",
+  "key": [
+   "no"
+  ],
+  "evidence": [
+   { "file": "PUR-08_v2.pdf", "page": 1, "quote": "A scanned image of a signature is not valid"
+   }
+  ]
+ },
+ {
+  "id": "q102",
+  "split": "dev",
+  "kind": "paraphrase",
+  "question": "A partner says it will sue us. Whom do I tell?",
+  "country": null,
+  "answer": "The Legal Department",
+  "key": [
+   "legal department"
+  ],
+  "evidence": [
+   { "file": "PUR-08_v2.pdf", "page": 3, "quote": "as soon as a supplier threatens legal action"
+   }
+  ]
+ },
+ {
+  "id": "q103",
+  "split": "dev",
+  "kind": "table",
+  "question": "Which check is needed for a service that holds confidential data?",
+  "country": null,
+  "answer": "A full security review",
+  "key": [
+   "full security review"
+  ],
+  "evidence": [
+   { "file": "PUR-09_v1.pdf", "page": 1, "quote": "Confidential Prices, drawings Full security review"
+   }
+  ]
+ },
+ {
+  "id": "q104",
+  "split": "test",
+  "kind": "table",
+  "question": "What check is needed for restricted data?",
+  "country": null,
+  "answer": "A full review and a penetration test report",
+  "key": [
+   "penetration test"
+  ],
+  "evidence": [
+   { "file": "PUR-09_v1.pdf", "page": 1, "quote": "Restricted Health data, passwords Full review and penetration test report"
+   }
+  ]
+ },
+ {
+  "id": "q105",
+  "split": "test",
+  "kind": "plain",
+  "question": "How long may a full security review take?",
+  "country": null,
+  "answer": "Up to 20 working days",
+  "key": [
+   "20"
+  ],
+  "evidence": [
+   { "file": "PUR-09_v1.pdf", "page": 2, "quote": "A full review takes up to 20 working days"
+   }
+  ]
+ },
+ {
+  "id": "q106",
+  "split": "test",
+  "kind": "plain",
+  "question": "How fast must a supplier report a data breach?",
+  "country": null,
+  "answer": "Within 24 hours",
+  "key": [
+   "24"
+  ],
+  "evidence": [
+   { "file": "PUR-09_v1.pdf", "page": 2, "quote": "report a data breach to us within 24 hours of finding it"
+   }
+  ]
+ },
+ {
+  "id": "q107",
+  "split": "dev",
+  "kind": "paraphrase",
+  "question": "Is a chatbot provider permitted to learn from what we type in?",
+  "country": null,
+  "answer": "No, unless the chief information officer agreed in writing",
+  "key": [
+   "no"
+  ],
+  "evidence": [
+   { "file": "PUR-09_v1.pdf", "page": 2, "quote": "A supplier may not use our data to train its models"
+   }
+  ]
+ },
+ {
+  "id": "q108",
+  "split": "test",
+  "kind": "plain",
+  "question": "From how many users must a service support single sign-on?",
+  "country": null,
+  "answer": "More than 25 users",
+  "key": [
+   "25"
+  ],
+  "evidence": [
+   { "file": "PUR-09_v1.pdf", "page": 3, "quote": "Every service with more than 25 users must support single sign-on"
+   }
+  ]
+ },
+ {
+  "id": "q109",
+  "split": "test",
+  "kind": "plain",
+  "question": "After how many days without use are licences withdrawn?",
+  "country": null,
+  "answer": "90 days",
+  "key": [
+   "90"
+  ],
+  "evidence": [
+   { "file": "PUR-09_v1.pdf", "page": 2, "quote": "licences that were not used for 90 days are withdrawn"
+   }
+  ]
+ },
+ {
+  "id": "q110",
+  "split": "dev",
+  "kind": "paraphrase",
+  "question": "When a cloud deal finishes, how soon do we get our files back?",
+  "country": null,
+  "answer": "Within 30 days",
+  "key": [
+   "30"
+  ],
+  "evidence": [
+   { "file": "PUR-09_v1.pdf", "page": 3, "quote": "The supplier returns our data in a common format within 30 days"
+   }
+  ]
+ },
+ {
+  "id": "q111",
+  "split": "test",
+  "kind": "country",
+  "question": "Where may data about employees in India be stored?",
+  "country": "India",
+  "answer": "In India or in the European Union",
+  "key": [
+   "india",
+   "european union"
+  ],
+  "evidence": [
+   { "file": "PUR-09_v1.pdf", "page": 2, "quote": "Data about employees in India may be stored in India or in the European Union"
+   }
+  ]
+ },
+ {
+  "id": "q112",
+  "split": "test",
+  "kind": "plain",
+  "question": "How much may a site manager spend in an emergency without an order?",
+  "country": null,
+  "answer": "EUR 20,000 for each emergency",
+  "key": [
+   "20,000"
+  ],
+  "evidence": [
+   { "file": "PUR-10_v2.pdf", "page": 1, "quote": "The site manager may spend up to EUR 20,000 for each emergency without an order"
+   }
+  ]
+ },
+ {
+  "id": "q113",
+  "split": "dev",
+  "kind": "plain",
+  "question": "How much may the shift supervisor spend at night?",
+  "country": null,
+  "answer": "EUR 5,000",
+  "key": [
+   "5,000"
+  ],
+  "evidence": [
+   { "file": "PUR-10_v2.pdf", "page": 1, "quote": "the shift supervisor may spend up to EUR 5,000"
+   }
+  ]
+ },
+ {
+  "id": "q114",
+  "split": "test",
+  "kind": "plain",
+  "question": "When must an emergency report be filed?",
+  "country": null,
+  "answer": "By the end of the next working day",
+  "key": [
+   "next working day"
+  ],
+  "evidence": [
+   { "file": "PUR-10_v2.pdf", "page": 1, "quote": "files an emergency report by the end of the next working day"
+   }
+  ]
+ },
+ {
+  "id": "q115",
+  "split": "test",
+  "kind": "table",
+  "question": "Who decides on an exception to payment terms?",
+  "country": null,
+  "answer": "The treasurer",
+  "key": [
+   "treasurer"
+  ],
+  "evidence": [
+   { "file": "PUR-10_v2.pdf", "page": 2, "quote": "Payment terms Treasurer"
+   }
+  ]
+ },
+ {
+  "id": "q116",
+  "split": "test",
+  "kind": "table",
+  "question": "Who decides on an exception to contract clauses?",
+  "country": null,
+  "answer": "The General Counsel",
+  "key": [
+   "general counsel"
+  ],
+  "evidence": [
+   { "file": "PUR-10_v2.pdf", "page": 2, "quote": "Contract clauses General Counsel"
+   }
+  ]
+ },
+ {
+  "id": "q117",
+  "split": "test",
+  "kind": "plain",
+  "question": "How long can an exception last?",
+  "country": null,
+  "answer": "Six months, renewable once",
+  "key": [
+   "six"
+  ],
+  "evidence": [
+   { "file": "PUR-10_v2.pdf", "page": 2, "quote": "An exception lasts for no more than six months and can be renewed once"
+   }
+  ]
+ },
+ {
+  "id": "q118",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "We will lose this year's money if we do not spend it by Friday. Does that justify a rush buy?",
+  "country": null,
+  "answer": "No, that is not an emergency",
+  "key": [
+   "no"
+  ],
+  "evidence": [
+   { "file": "PUR-10_v2.pdf", "page": 1, "quote": "a budget that is about to expire or a forgotten order is not an emergency"
+   }
+  ]
+ },
+ {
+  "id": "q119",
+  "split": "test",
+  "kind": "plain",
+  "question": "When are the powers of the crisis team over?",
+  "country": null,
+  "answer": "After 30 days unless the board extends them",
+  "key": [
+   "30"
+  ],
+  "evidence": [
+   { "file": "PUR-10_v2.pdf", "page": 2, "quote": "Its powers end after 30 days unless the board extends them"
+   }
+  ]
+ },
+ {
+  "id": "q120",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "Are there any rules that can never be waived?",
+  "country": null,
+  "answer": "Sanctions checks, the ban on self-approval and the call-back on bank details",
+  "key": [
+   "sanctions",
+   "self-approval"
+  ],
+  "evidence": [
+   { "file": "PUR-10_v2.pdf", "page": 2, "quote": "No exception is possible for sanctions checks, for the ban on self-approval or for the call-back on bank details"
+   }
+  ]
+ },
+ {
+  "id": "q121",
+  "split": "test",
+  "kind": "table",
+  "question": "How long are invoices and payment files kept?",
+  "country": null,
+  "answer": "10 years",
+  "key": [
+   "10"
+  ],
+  "evidence": [
+   { "file": "PUR-11_v1.pdf", "page": 1, "quote": "Invoices and payment files 10 years"
+   }
+  ]
+ },
+ {
+  "id": "q122",
+  "split": "test",
+  "kind": "table",
+  "question": "How long do we keep offers that were not chosen?",
+  "country": null,
+  "answer": "3 years",
+  "key": [
+   "3"
+  ],
+  "evidence": [
+   { "file": "PUR-11_v1.pdf", "page": 1, "quote": "Offers that were not chosen 3 years"
+   }
+  ]
+ },
+ {
+  "id": "q123",
+  "split": "test",
+  "kind": "table",
+  "question": "How quickly must a major audit finding be corrected?",
+  "country": null,
+  "answer": "Within 90 days",
+  "key": [
+   "90"
+  ],
+  "evidence": [
+   { "file": "PUR-11_v1.pdf", "page": 2, "quote": "Major 90 days"
+   }
+  ]
+ },
+ {
+  "id": "q124",
+  "split": "test",
+  "kind": "country",
+  "question": "For how many years are tax invoices kept in India?",
+  "country": "India",
+  "answer": "Eight years by local rule; the ten-year period in the table still applies",
+  "key": [
+   "eight"
+  ],
+  "evidence": [
+   { "file": "PUR-11_v1.pdf", "page": 1, "quote": "In India, tax invoices are kept for eight years"
+   }
+  ]
+ },
+ {
+  "id": "q125",
+  "split": "test",
+  "kind": "plain",
+  "question": "When does the system delete electronic records?",
+  "country": null,
+  "answer": "In the first week of February",
+  "key": [
+   "february"
+  ],
+  "evidence": [
+   { "file": "PUR-11_v1.pdf", "page": 2, "quote": "deletes electronic records during the first week of February"
+   }
+  ]
+ },
+ {
+  "id": "q126",
+  "split": "test",
+  "kind": "plain",
+  "question": "Above what contract value do we have the right to inspect the supplier's books?",
+  "country": null,
+  "answer": "Above EUR 250,000",
+  "key": [
+   "250,000"
+  ],
+  "evidence": [
+   { "file": "PUR-11_v1.pdf", "page": 2, "quote": "Contracts above EUR 250,000 give us the right to inspect the supplier's books"
+   }
+  ]
+ },
+ {
+  "id": "q127",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "Lawyers are fighting over an old deal. May its paperwork be thrown out on schedule?",
+  "country": null,
+  "answer": "No, records under a legal hold are kept",
+  "key": [
+   "no"
+  ],
+  "evidence": [
+   { "file": "PUR-11_v1.pdf", "page": 2, "quote": "Records under a hold are not destroyed, even when the normal period has passed"
+   }
+  ]
+ },
+ {
+  "id": "q128",
+  "split": "dev",
+  "kind": "plain",
+  "question": "How long before an audit is it announced?",
+  "country": null,
+  "answer": "Four weeks, except when fraud is suspected",
+  "key": [
+   "four weeks"
+  ],
+  "evidence": [
+   { "file": "PUR-11_v1.pdf", "page": 2, "quote": "Audits are announced four weeks ahead, except when fraud is suspected"
+   }
+  ]
+ },
+ {
+  "id": "q129",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "Is it all right to store files on a USB key?",
+  "country": null,
+  "answer": "No, use the document system",
+  "key": [
+   "no"
+  ],
+  "evidence": [
+   { "file": "PUR-11_v1.pdf", "page": 2, "quote": "not on personal drives or memory sticks"
+   }
+  ]
+ },
+ {
+  "id": "q130",
+  "split": "dev",
+  "kind": "table",
+  "question": "What is the target for delivery on time in the supplier scorecard?",
+  "country": null,
+  "answer": "95 percent",
+  "key": [
+   "95"
+  ],
+  "evidence": [
+   { "file": "PUR-12_v1.pdf", "page": 1, "quote": "Delivery on time 95 percent 35 percent"
+   }
+  ]
+ },
+ {
+  "id": "q131",
+  "split": "dev",
+  "kind": "table",
+  "question": "What happens to a supplier with a score of 55?",
+  "country": null,
+  "answer": "Grade D, no new orders",
+  "key": [
+   "no new orders"
+  ],
+  "evidence": [
+   { "file": "PUR-12_v1.pdf", "page": 1, "quote": "D Below 60 No new orders"
+   }
+  ]
+ },
+ {
+  "id": "q132",
+  "split": "test",
+  "kind": "table",
+  "question": "Which score range gives a supplier grade B?",
+  "country": null,
+  "answer": "75 to 89",
+  "key": [
+   "75",
+   "89"
+  ],
+  "evidence": [
+   { "file": "PUR-12_v1.pdf", "page": 1, "quote": "B 75 to 89 Normal business"
+   }
+  ]
+ },
+ {
+  "id": "q133",
+  "split": "dev",
+  "kind": "plain",
+  "question": "When does a delivery count as on time?",
+  "country": null,
+  "answer": "At most one day early or two days late",
+  "key": [
+   "one day",
+   "two days"
+  ],
+  "evidence": [
+   { "file": "PUR-12_v1.pdf", "page": 1, "quote": "no more than one day early and no more than two days late"
+   }
+  ]
+ },
+ {
+  "id": "q134",
+  "split": "dev",
+  "kind": "plain",
+  "question": "How long may an improvement plan run?",
+  "country": null,
+  "answer": "Six months",
+  "key": [
+   "six"
+  ],
+  "evidence": [
+   { "file": "PUR-12_v1.pdf", "page": 2, "quote": "The plan runs for six months at most"
+   }
+  ]
+ },
+ {
+  "id": "q135",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "How young can factory staff be?",
+  "country": null,
+  "answer": "16, or 18 for work with special risks",
+  "key": [
+   "16"
+  ],
+  "evidence": [
+   { "file": "PUR-12_v1.pdf", "page": 2, "quote": "employ nobody under the age of 16"
+   }
+  ]
+ },
+ {
+  "id": "q136",
+  "split": "test",
+  "kind": "plain",
+  "question": "What share of recycled cardboard must packaging contain?",
+  "country": null,
+  "answer": "At least 50 percent",
+  "key": [
+   "50"
+  ],
+  "evidence": [
+   { "file": "PUR-12_v1.pdf", "page": 2, "quote": "Packaging contains at least 50 percent recycled cardboard"
+   }
+  ]
+ },
+ {
+  "id": "q137",
+  "split": "dev",
+  "kind": "plain",
+  "question": "Which suppliers report their greenhouse gas emissions?",
+  "country": null,
+  "answer": "Those with a yearly spend above EUR 1 million",
+  "key": [
+   "1 million"
+  ],
+  "evidence": [
+   { "file": "PUR-12_v1.pdf", "page": 2, "quote": "Suppliers with a yearly spend above EUR 1 million report their greenhouse gas emissions"
+   }
+  ]
+ },
+ {
+  "id": "q138",
+  "split": "test",
+  "kind": "table",
+  "question": "Which class may be booked for a flight of 8 hours?",
+  "country": null,
+  "answer": "Premium economy",
+  "key": [
+   "premium economy"
+  ],
+  "evidence": [
+   { "file": "TRV-01_v5.pdf", "page": 1, "quote": "6 to 10 hours Premium economy"
+   }
+  ]
+ },
+ {
+  "id": "q139",
+  "split": "test",
+  "kind": "table",
+  "question": "What is the hotel limit per night in Amsterdam?",
+  "country": null,
+  "answer": "EUR 105",
+  "key": [
+   "105"
+  ],
+  "evidence": [
+   { "file": "TRV-01_v5.pdf", "page": 2, "quote": "Amsterdam Netherlands EUR 105"
+   }
+  ]
+ },
+ {
+  "id": "q140",
+  "split": "test",
+  "kind": "table",
+  "question": "How much can I spend on a hotel in Osaka?",
+  "country": null,
+  "answer": "EUR 180 a night",
+  "key": [
+   "180"
+  ],
+  "evidence": [
+   { "file": "TRV-01_v5.pdf", "page": 2, "quote": "Osaka Japan EUR 180"
+   }
+  ]
+ },
+ {
+  "id": "q141",
+  "split": "test",
+  "kind": "table",
+  "question": "What is the nightly hotel limit for Munich?",
+  "country": null,
+  "answer": "EUR 200",
+  "key": [
+   "200"
+  ],
+  "evidence": [
+   { "file": "TRV-01_v5.pdf", "page": 2, "quote": "Munich Germany EUR 200"
+   }
+  ]
+ },
+ {
+  "id": "q142",
+  "split": "dev",
+  "kind": "table",
+  "question": "What is the highest amount paid for dinner?",
+  "country": null,
+  "answer": "EUR 35",
+  "key": [
+   "35"
+  ],
+  "evidence": [
+   { "file": "TRV-01_v5.pdf", "page": 3, "quote": "Dinner EUR 35"
+   }
+  ]
+ },
+ {
+  "id": "q143",
+  "split": "dev",
+  "kind": "plain",
+  "question": "After how many days is a travel claim no longer paid?",
+  "country": null,
+  "answer": "After 90 days",
+  "key": [
+   "90"
+  ],
+  "evidence": [
+   { "file": "TRV-01_v5.pdf", "page": 3, "quote": "Claims older than 90 days are not paid"
+   }
+  ]
+ },
+ {
+  "id": "q144",
+  "split": "dev",
+  "kind": "plain",
+  "question": "From what amount is a receipt needed for travel costs?",
+  "country": null,
+  "answer": "Above EUR 10",
+  "key": [
+   "10"
+  ],
+  "evidence": [
+   { "file": "TRV-01_v5.pdf", "page": 4, "quote": "A receipt is needed for every cost above EUR 10"
+   }
+  ]
+ },
+ {
+  "id": "q145",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "I got a ticket for driving too fast on the way to a client. Is it reimbursed?",
+  "country": null,
+  "answer": "No",
+  "key": [
+   "no"
+  ],
+  "evidence": [
+   { "file": "TRV-01_v5.pdf", "page": 2, "quote": "Fines for parking or speeding are never paid by the company"
+   }
+  ]
+ },
+ {
+  "id": "q146",
+  "split": "dev",
+  "kind": "plain",
+  "question": "What is the limit per person for customer entertainment?",
+  "country": null,
+  "answer": "EUR 80",
+  "key": [
+   "80"
+  ],
+  "evidence": [
+   { "file": "TRV-01_v5.pdf", "page": 3, "quote": "The limit is EUR 80 per person"
+   }
+  ]
+ },
+ {
+  "id": "q147",
+  "split": "dev",
+  "kind": "paraphrase",
+  "question": "Can the whole department go on a single plane?",
+  "country": null,
+  "answer": "No, at most eight members of a team",
+  "key": [
+   "eight"
+  ],
+  "evidence": [
+   { "file": "TRV-01_v5.pdf", "page": 4, "quote": "No more than eight members of the same team may travel on one aircraft"
+   }
+  ]
+ },
+ {
+  "id": "q148",
+  "split": "dev",
+  "kind": "paraphrase",
+  "question": "What if I want to stay for the weekend as a holiday afterwards?",
+  "country": null,
+  "answer": "Private days are allowed; the company pays only what the business trip would have cost",
+  "key": [
+   "private"
+  ],
+  "evidence": [
+   { "file": "TRV-01_v5.pdf", "page": 4, "quote": "An employee may add private days to a trip"
+   }
+  ]
+ },
+ {
+  "id": "q149",
+  "split": "dev",
+  "kind": "country",
+  "question": "What is the full-day allowance in Pune?",
+  "country": "India",
+  "answer": "INR 1,500",
+  "key": [
+   "1,500"
+  ],
+  "evidence": [
+   { "file": "TRV-02_v2.pdf", "page": 1, "quote": "Group B: Pune, Chennai, Hyderabad INR 1,500 INR 750"
+   }
+  ]
+ },
+ {
+  "id": "q150",
+  "split": "test",
+  "kind": "country",
+  "question": "What rate per kilometre is paid for a motorcycle in India?",
+  "country": "India",
+  "answer": "INR 6",
+  "key": [
+   "6"
+  ],
+  "evidence": [
+   { "file": "TRV-02_v2.pdf", "page": 2, "quote": "Motorcycle INR 6"
+   }
+  ]
+ },
+ {
+  "id": "q151",
+  "split": "dev",
+  "kind": "country",
+  "question": "What is the hotel limit for a department head in a Group A city?",
+  "country": "India",
+  "answer": "INR 11,000",
+  "key": [
+   "11,000"
+  ],
+  "evidence": [
+   { "file": "TRV-02_v2.pdf", "page": 1, "quote": "Group A INR 7,500 INR 11,000"
+   }
+  ]
+ },
+ {
+  "id": "q152",
+  "split": "test",
+  "kind": "country",
+  "question": "How large can a travel advance be in India?",
+  "country": "India",
+  "answer": "Up to 80 percent of the expected cost",
+  "key": [
+   "80"
+  ],
+  "evidence": [
+   { "file": "TRV-02_v2.pdf", "page": 2, "quote": "An advance of up to 80 percent of the expected cost"
+   }
+  ]
+ },
+ {
+  "id": "q153",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "I slept at my cousin's place during a work visit. Do I get anything?",
+  "country": "India",
+  "answer": "INR 1,000 a night",
+  "key": [
+   "1,000"
+  ],
+  "evidence": [
+   { "file": "TRV-02_v2.pdf", "page": 1, "quote": "stays with friends or family receives INR 1,000 a night"
+   }
+  ]
+ },
+ {
+  "id": "q154",
+  "split": "test",
+  "kind": "country",
+  "question": "What is the meal allowance for a full day of 24 hours in Germany?",
+  "country": "Germany",
+  "answer": "EUR 28",
+  "key": [
+   "28"
+  ],
+  "evidence": [
+   { "file": "TRV-03_v2.pdf", "page": 1, "quote": "Full day of 24 hours EUR 28"
+   }
+  ]
+ },
+ {
+  "id": "q155",
+  "split": "dev",
+  "kind": "country",
+  "question": "When are flights inside Germany allowed?",
+  "country": "Germany",
+  "answer": "When the train journey takes more than five hours",
+  "key": [
+   "five"
+  ],
+  "evidence": [
+   { "file": "TRV-03_v2.pdf", "page": 1, "quote": "only when the train journey takes more than five hours"
+   }
+  ]
+ },
+ {
+  "id": "q156",
+  "split": "dev",
+  "kind": "country",
+  "question": "How much is paid per kilometre for a private car in Germany?",
+  "country": "Germany",
+  "answer": "EUR 0.30",
+  "key": [
+   "0.30"
+  ],
+  "evidence": [
+   { "file": "TRV-03_v2.pdf", "page": 1, "quote": "The use of a private car is paid at EUR 0.30 per kilometre"
+   }
+  ]
+ },
+ {
+  "id": "q157",
+  "split": "test",
+  "kind": "paraphrase",
+  "question": "What do I get if I lost the bill for my lodging in Germany?",
+  "country": "Germany",
+  "answer": "EUR 20 for each night",
+  "key": [
+   "20"
+  ],
+  "evidence": [
+   { "file": "TRV-03_v2.pdf", "page": 2, "quote": "Without a hotel receipt, a fixed amount of EUR 20 is paid"
+   }
+  ]
+ },
+ {
+  "id": "q158",
+  "split": "test",
+  "kind": "unanswerable",
+  "question": "What is the hotel limit per night in Dublin?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q159",
+  "split": "dev",
+  "kind": "unanswerable",
+  "question": "Which role approves a sponsorship of a sports club?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q160",
+  "split": "test",
+  "kind": "unanswerable",
+  "question": "How many days of paid holiday do employees receive?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q161",
+  "split": "test",
+  "kind": "unanswerable",
+  "question": "What is the monthly limit for a fuel card?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q162",
+  "split": "test",
+  "kind": "unanswerable",
+  "question": "How much is the company's car allowance for sales staff?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q163",
+  "split": "dev",
+  "kind": "unanswerable",
+  "question": "What is the daily allowance for trips inside Sri Lanka?",
+  "country": "India",
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q164",
+  "split": "test",
+  "kind": "unanswerable",
+  "question": "Which bank issues the purchasing cards?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q165",
+  "split": "dev",
+  "kind": "unanswerable",
+  "question": "What interest do we pay a supplier when our payment is late?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q166",
+  "split": "test",
+  "kind": "unanswerable",
+  "question": "How many security guards must be on site during an emergency?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q167",
+  "split": "dev",
+  "kind": "unanswerable",
+  "question": "What is the phone number of the confidential line?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q168",
+  "split": "dev",
+  "kind": "unanswerable",
+  "question": "How long is the warranty period for electronic equipment?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q169",
+  "split": "dev",
+  "kind": "unanswerable",
+  "question": "What discount do we get under the office supplies framework agreement?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q170",
+  "split": "test",
+  "kind": "unanswerable",
+  "question": "Which tender portal software does the company use?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q171",
+  "split": "test",
+  "kind": "unanswerable",
+  "question": "What is the penalty for a supplier that delivers late?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q172",
+  "split": "dev",
+  "kind": "unanswerable",
+  "question": "How many suppliers are in the vendor register?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q173",
+  "split": "test",
+  "kind": "unanswerable",
+  "question": "Can I work from another country for a month?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q174",
+  "split": "test",
+  "kind": "unanswerable",
+  "question": "What does the online course for cardholders cost?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q175",
+  "split": "dev",
+  "kind": "unanswerable",
+  "question": "Who is the current Data Protection Officer?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q176",
+  "split": "dev",
+  "kind": "unanswerable",
+  "question": "How much insurance cover must a cleaning contractor have?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q177",
+  "split": "test",
+  "kind": "unanswerable",
+  "question": "Does the company match donations to charity?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q178",
+  "split": "test",
+  "kind": "unanswerable",
+  "question": "How much parental leave can an employee in Germany take?",
+  "country": "Germany",
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q179",
+  "split": "test",
+  "kind": "unanswerable",
+  "question": "Which laptop model is standard for engineers?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q180",
+  "split": "dev",
+  "kind": "unanswerable",
+  "question": "What is the budget for the supplier day in September?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q181",
+  "split": "test",
+  "kind": "unanswerable",
+  "question": "May I bring my dog on a business trip?",
+  "country": null,
+  "answer": null,
+  "key": [],
+  "evidence": []
+ },
+ {
+  "id": "q182",
+  "split": "test",
+  "kind": "multi",
+  "question": "I want to buy a EUR 40,000 machine for a site in the United States. Who approves it and how many offers do I need?",
+  "country": "United States",
+  "answer": "A department head, three written offers, and an investment request because it is a capital purchase",
+  "key": [
+   "department head",
+   "three"
+  ],
+  "evidence": [
+   { "file": "PUR-01_v4.pdf", "page": 2, "quote": "United States EUR 15,000 EUR 60,000 EUR 225,000"
+   },
+   { "file": "PUR-03_v2.pdf", "page": 1, "quote": "EUR 5,001 to EUR 50,000 Three written offers"
+   }
+  ]
+ },
+ {
+  "id": "q183",
+  "split": "test",
+  "kind": "multi",
+  "question": "A new vendor in India will cost EUR 30,000 this year. Which country documents are needed and who approves the order?",
+  "country": "India",
+  "answer": "PAN card and GST certificate; a department head in India (limit EUR 35,000)",
+  "key": [
+   "pan",
+   "gst",
+   "department head"
+  ],
+  "evidence": [
+   { "file": "PUR-02_v2.pdf", "page": 2, "quote": "India PAN card and GST certificate"
+   },
+   { "file": "PUR-01_v4.pdf", "page": 2, "quote": "India EUR 8,000 EUR 35,000 EUR 120,000"
+   }
+  ]
+ },
+ {
+  "id": "q184",
+  "split": "test",
+  "kind": "multi",
+  "question": "We used a supplier for the first time in an emergency. How soon must it be registered and which two documents about the bank and tax are always needed?",
+  "country": null,
+  "answer": "Within ten working days; bank confirmation letter and tax registration certificate",
+  "key": [
+   "ten",
+   "bank confirmation",
+   "tax registration"
+  ],
+  "evidence": [
+   { "file": "PUR-10_v2.pdf", "page": 2, "quote": "is registered within ten working days"
+   },
+   { "file": "PUR-02_v2.pdf", "page": 1, "quote": "Bank confirmation letter Always"
+   }
+  ]
+ },
+ {
+  "id": "q185",
+  "split": "test",
+  "kind": "multi",
+  "question": "A software contract worth EUR 90,000 covers confidential data. Which security check is needed and who signs it?",
+  "country": null,
+  "answer": "A full security review; a department head and a purchasing manager sign",
+  "key": [
+   "full security review",
+   "department head",
+   "purchasing manager"
+  ],
+  "evidence": [
+   { "file": "PUR-09_v1.pdf", "page": 1, "quote": "Confidential Prices, drawings Full security review"
+   },
+   { "file": "PUR-08_v2.pdf", "page": 1, "quote": "Up to EUR 100,000 Department head Purchasing manager"
+   }
+  ]
+ },
+ {
+  "id": "q186",
+  "split": "test",
+  "kind": "multi",
+  "question": "A delivery was damaged in transport. How many days do we have to send it back, and what happens if no credit note arrives?",
+  "country": null,
+  "answer": "7 days; after 20 working days Accounts Payable holds back the same amount",
+  "key": [
+   "7",
+   "20"
+  ],
+  "evidence": [
+   { "file": "PUR-05_v2.pdf", "page": 2, "quote": "Damaged in transport 7 days"
+   },
+   { "file": "PUR-05_v2.pdf", "page": 3, "quote": "If no credit note arrives within 20 working days"
+   }
+  ]
+ },
+ {
+  "id": "q187",
+  "split": "test",
+  "kind": "multi",
+  "question": "Can I buy a EUR 200 software licence with my purchasing card, and if not, where do I request it?",
+  "country": null,
+  "answer": "No, software may not be bought by card; request it through the IT portal",
+  "key": [
+   "no",
+   "it portal"
+  ],
+  "evidence": [
+   { "file": "PUR-07_v2.pdf", "page": 2, "quote": "software of any kind, including free trials that need a card number"
+   },
+   { "file": "PUR-09_v1.pdf", "page": 1, "quote": "New tools are requested through the IT portal and not by purchasing card"
+   }
+  ]
+ },
+ {
+  "id": "q188",
+  "split": "test",
+  "kind": "multi",
+  "question": "How long are contracts kept after they end, and how long before the end date does the register send a reminder?",
+  "country": null,
+  "answer": "10 years after they end; 120 days before",
+  "key": [
+   "10",
+   "120"
+  ],
+  "evidence": [
+   { "file": "PUR-11_v1.pdf", "page": 1, "quote": "Contracts 10 years after they end"
+   },
+   { "file": "PUR-08_v2.pdf", "page": 2, "quote": "a reminder 120 days before the end date"
+   }
+  ]
+ },
+ {
+  "id": "q189",
+  "split": "test",
+  "kind": "multi",
+  "question": "I am based in Germany and drive my own car to a customer dinner. What is the kilometre rate and the entertainment limit per person?",
+  "country": "Germany",
+  "answer": "EUR 0.30 per kilometre and EUR 80 per person",
+  "key": [
+   "0.30",
+   "80"
+  ],
+  "evidence": [
+   { "file": "TRV-03_v2.pdf", "page": 1, "quote": "The use of a private car is paid at EUR 0.30 per kilometre"
+   },
+   { "file": "TRV-01_v5.pdf", "page": 3, "quote": "The limit is EUR 80 per person"
+   }
+  ]
+ },
+ {
+  "id": "q190",
+  "split": "test",
+  "kind": "multi",
+  "question": "A supplier changed its bank account and the call-back shows it was fraud. Whom do we inform, and can anyone grant an exception to the call-back?",
+  "country": null,
+  "answer": "The Security Desk within one hour; no exception is possible",
+  "key": [
+   "security desk",
+   "no"
+  ],
+  "evidence": [
+   { "file": "PUR-02_v2.pdf", "page": 3, "quote": "informs the Security Desk within one hour"
+   },
+   { "file": "PUR-10_v2.pdf", "page": 2, "quote": "No exception is possible for sanctions checks, for the ban on self-approval or for the call-back on bank details"
+   }
+  ]
+ },
+ {
+  "id": "q191",
+  "split": "test",
+  "kind": "multi",
+  "question": "I sit on a tender team and hold shares in a listed bidder. From what holding is that a conflict, and when do I sign a declaration?",
+  "country": null,
+  "answer": "More than 1 percent; before seeing the offers",
+  "key": [
+   "1 percent",
+   "before"
+  ],
+  "evidence": [
+   { "file": "PUR-06_v3.pdf", "page": 1, "quote": "an employee holds more than 1 percent of a listed supplier"
+   },
+   { "file": "PUR-03_v2.pdf", "page": 2, "quote": "Members sign a declaration of interests before they see the offers"
+   }
+  ]
+ },
+ {
+  "id": "q192",
+  "split": "test",
+  "kind": "multi",
+  "question": "For a EUR 260,000 purchase, how many suppliers are invited and who approves the order under the standard limits?",
+  "country": null,
+  "answer": "A formal tender with five suppliers; the chief financial officer",
+  "key": [
+   "five",
+   "chief financial officer"
+  ],
+  "evidence": [
+   { "file": "PUR-03_v2.pdf", "page": 1, "quote": "Above EUR 200,000 Formal tender, five suppliers invited"
+   },
+   { "file": "PUR-01_v4.pdf", "page": 1, "quote": "Chief financial officer EUR 1,000,000"
+   }
+  ]
+ },
+ {
+  "id": "q193",
+  "split": "test",
+  "kind": "multi",
+  "question": "What weight does sustainability have in a formal tender and in the supplier scorecard?",
+  "country": null,
+  "answer": "At least 10 percent in a tender and 10 percent in the scorecard",
+  "key": [
+   "10 percent"
+  ],
+  "evidence": [
+   { "file": "PUR-03_v2.pdf", "page": 2, "quote": "Sustainability must count for at least 10 percent in every formal tender"
+   },
+   { "file": "PUR-12_v1.pdf", "page": 1, "quote": "Sustainability Score of 60 10 percent"
+   }
+  ]
+ },
+ {
+  "id": "q194",
+  "split": "test",
+  "kind": "multi",
+  "question": "A supplier will handle personal data. Do we need a written contract, and what must be signed before the data is shared?",
+  "country": null,
+  "answer": "Yes, a separate written contract; a data processing agreement",
+  "key": [
+   "yes",
+   "data processing agreement"
+  ],
+  "evidence": [
+   { "file": "PUR-08_v2.pdf", "page": 1, "quote": "the supplier will process personal data"
+   },
+   { "file": "PUR-09_v1.pdf", "page": 2, "quote": "A data processing agreement is signed before any personal data is shared"
+   }
+  ]
+ },
+ {
+  "id": "q195",
+  "split": "test",
+  "kind": "multi",
+  "question": "Who approves a single source form for EUR 150,000 and for how long is the form valid?",
+  "country": null,
+  "answer": "The chief financial officer; one purchase and no longer than 12 months",
+  "key": [
+   "chief financial officer",
+   "12 months"
+  ],
+  "evidence": [
+   { "file": "PUR-03_v2.pdf", "page": 2, "quote": "Above that amount the chief financial officer approves"
+   },
+   { "file": "PUR-03_v2.pdf", "page": 2, "quote": "valid for one purchase and for no longer than 12 months"
+   }
+  ]
+ },
+ {
+  "id": "q196",
+  "split": "test",
+  "kind": "multi",
+  "question": "I travel from Pune to Mumbai for a full day. What is my allowance, and by when must I submit the claim to be paid that month?",
+  "country": "India",
+  "answer": "INR 1,800, claim by the 5th of the month",
+  "key": [
+   "1,800",
+   "5th"
+  ],
+  "evidence": [
+   { "file": "TRV-02_v2.pdf", "page": 1, "quote": "Group A: Mumbai, Delhi, Bengaluru INR 1,800 INR 900"
+   },
+   { "file": "TRV-02_v2.pdf", "page": 2, "quote": "by the 5th of the month to be paid at the end of the same month"
+   }
+  ]
+ },
+ {
+  "id": "q197",
+  "split": "test",
+  "kind": "multi",
+  "question": "A supplier gave us two bad scorecards with grade D. What happens to it, and how long must we keep the vendor checks?",
+  "country": null,
+  "answer": "A planned exit; vendor checks are kept 5 years after the last payment",
+  "key": [
+   "exit",
+   "5 years"
+  ],
+  "evidence": [
+   { "file": "PUR-12_v1.pdf", "page": 2, "quote": "Two grades of D in a row lead to a planned exit"
+   },
+   { "file": "PUR-11_v1.pdf", "page": 1, "quote": "Vendor checks 5 years after last payment"
+   }
+  ]
+ },
+ {
+  "id": "q198",
+  "split": "test",
+  "kind": "multi",
+  "question": "An invoice price is 4 percent above the order. Is that within tolerance, and how long does the buyer have to fix it?",
+  "country": null,
+  "answer": "No, the tolerance is 2 percent or EUR 50; five working days",
+  "key": [
+   "no",
+   "five"
+  ],
+  "evidence": [
+   { "file": "PUR-04_v3.pdf", "page": 1, "quote": "Unit price 2 percent EUR 50"
+   },
+   { "file": "PUR-04_v3.pdf", "page": 2, "quote": "The buyer has five working days to correct the order"
+   }
+  ]
+ },
+ {
+  "id": "q199",
+  "split": "test",
+  "kind": "multi",
+  "question": "Which class can I fly for a 12-hour trip and who has to approve travel to another continent?",
+  "country": null,
+  "answer": "Business class; the line manager and the department head",
+  "key": [
+   "business",
+   "department head"
+  ],
+  "evidence": [
+   { "file": "TRV-01_v5.pdf", "page": 1, "quote": "More than 10 hours Business"
+   },
+   { "file": "TRV-01_v5.pdf", "page": 1, "quote": "Trips to another continent also need the approval of the department head"
+   }
+  ]
+ },
+ {
+  "id": "q200",
+  "split": "test",
+  "kind": "multi",
+  "question": "A supplier in the United Kingdom invites me to a EUR 65 lunch. Is it within the meal limit, and would it be allowed during a tender?",
+  "country": "United Kingdom",
+  "answer": "Yes, the limit is EUR 70; nothing may be accepted during a tender",
+  "key": [
+   "70",
+   "nothing"
+  ],
+  "evidence": [
+   { "file": "PUR-06_v3.pdf", "page": 2, "quote": "United Kingdom EUR 50 EUR 70"
+   },
+   { "file": "PUR-06_v3.pdf", "page": 2, "quote": "accept nothing from any bidder, not even a coffee or a meal"
+   }
+  ]
+ },
+ {
+  "id": "q201",
+  "split": "test",
+  "kind": "multi",
+  "question": "We are paying a new supplier 25 percent in advance on a EUR 80,000 order. What security is needed and does the deal need a separate contract?",
+  "country": null,
+  "answer": "A bank guarantee for the same amount; yes, above EUR 75,000",
+  "key": [
+   "bank guarantee",
+   "yes"
+  ],
+  "evidence": [
+   { "file": "PUR-04_v3.pdf", "page": 3, "quote": "Up to 30 percent of the order value may be paid in advance"
+   },
+   { "file": "PUR-08_v2.pdf", "page": 1, "quote": "the value is above EUR 75,000"
+   }
+  ]
+ }
+]
