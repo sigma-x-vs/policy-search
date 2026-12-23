@@ -1,7 +1,7 @@
 "use strict";
 
 const $ = (id) => document.getElementById(id);
-let open = null; // the reference shown on the sheet: {file, policy, version, page, passage, marks}
+let open = null; // what the sheet shows: {file, policy, version, page, passage, marks, text}
 
 // All text from policies, models and users goes through textContent, so it can never run as code.
 function make(tag, className, text) {
@@ -49,27 +49,53 @@ function paint(node, text, marks) {
 
 async function showPage(reference, item) {
   const page = await call(`/api/page/${encodeURIComponent(reference.file)}/${reference.page}`);
-  open = { ...reference, pages: page.pages };
+  open = { ...reference, text: page.text };
   document.querySelectorAll(".item").forEach((other) => other.setAttribute("aria-current", String(other === item)));
   $("sheet-title").textContent = `${reference.policy}, version ${reference.version}`;
   $("sheet-page").textContent = `Page ${reference.page} of ${page.pages}`;
   $("previous").disabled = reference.page <= 1;
   $("next").disabled = reference.page >= page.pages;
   const [from, to] = reference.passage;
-  const band = make("span", "band");
-  paint(band, page.text.slice(from, to), reference.marks.map(([a, b]) => [a - from, b - from]));
-  $("sheet-text").replaceChildren(page.text.slice(0, from), band, page.text.slice(to));
   $("sheet").hidden = false;
-  fitLines(page.text);
-  const target = band.querySelector("mark") || band;
+  drawPage();
+  const target = $("sheet-text").querySelector("mark") || $("sheet-text").querySelector(".band");
   $("sheet-text").scrollTop = to > from ? target.offsetTop - $("sheet-text").offsetTop - 80 : 0;
 }
 
-// Keeps the line breaks of the printed page by choosing a type size at which the longest line fits.
-function fitLines(text) {
-  const longest = Math.max(...text.split("\n").map((line) => line.length), 40);
-  const size = $("sheet-text").clientWidth / (longest * 0.49);
-  $("sheet-text").style.fontSize = `${Math.min(17, Math.max(13.5, size))}px`;
+// Keeps the printed lines if they fit at a readable size. If not, the lines of a paragraph are joined.
+const LARGEST = 17, SMALLEST = 13.5;
+
+function drawPage() {
+  const sheet = $("sheet-text");
+  sheet.style.whiteSpace = "pre";
+  paintPage(open.text);
+  for (let size = LARGEST; size >= SMALLEST; size -= 0.25) {
+    sheet.style.fontSize = `${size}px`;
+    if (sheet.scrollWidth <= sheet.clientWidth) return;
+  }
+  sheet.style.whiteSpace = "";
+  sheet.style.fontSize = `${LARGEST}px`;
+  paintPage(joinLines(open.text));
+}
+
+function paintPage(text) {
+  const [from, to] = open.passage;
+  const band = make("span", "band");
+  paint(band, text.slice(from, to), open.marks.map(([a, b]) => [a - from, b - from]));
+  $("sheet-text").replaceChildren(text.slice(0, from), band, text.slice(to));
+}
+
+// Headings, table rows and ends of sentences keep their line break. A space replaces each other break,
+// so the text keeps its length and the marked positions stay right.
+function joinLines(text) {
+  const lines = text.split("\n");
+  const full = 0.9 * Math.max(...lines.map((line) => line.length));
+  return lines.map((line, i) => {
+    if (i === lines.length - 1) return line;
+    const next = lines[i + 1].split(" ")[0];
+    const wrapped = next && line.length + 1 + next.length > full && !/[.;:?!]\s*$/.test(line);
+    return line + (wrapped ? " " : "\n");
+  }).join("");
 }
 
 function listItem(reference, ...content) {
@@ -181,5 +207,13 @@ for (const [id, step] of [["previous", -1], ["next", 1]]) {
     showPage({ ...open, page: open.page + step, passage: [0, 0], marks: [] }, null).catch(report);
   });
 }
+
+// Fits the page again when its width changes, for example when the window is resized.
+let width = 0;
+new ResizeObserver(([entry]) => {
+  if (entry.contentRect.width === width) return;
+  width = entry.contentRect.width;
+  if (open && width) drawPage();
+}).observe($("sheet"));
 
 start().catch(() => show("login"));

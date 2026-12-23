@@ -5,6 +5,7 @@
   --policy: Charter, "Bitstream Charter", Cambria, Georgia, serif;
 }
 * { box-sizing: border-box; }
+html { scrollbar-gutter: stable; }
 [hidden] { display: none !important; }
 body { margin: 0; background: var(--desk); color: var(--ink); font: 1rem/1.5 var(--ui); }
 h1, h2, p { margin: 0; }
@@ -56,7 +57,7 @@ mark { background: var(--marker); color: inherit; border-radius: 2px; }
 
 .sheet { position: sticky; top: 1rem; background: var(--paper); padding: 2.4rem 2.6rem 1rem; box-shadow: 0 1px 0 var(--line), 0 14px 30px -18px #17343b80; }
 .sheet h2 { font-size: 1rem; padding-bottom: 1rem; }
-#sheet-text { max-height: calc(100vh - 12rem); overflow: auto; }
+#sheet-text { max-height: calc(100vh - 12rem); overflow: auto; scrollbar-gutter: stable; }
 .sheet footer { display: flex; justify-content: space-between; align-items: center; margin-top: 1rem; color: var(--soft); }
 
 @media (max-width: 860px) {
